@@ -375,3 +375,15 @@ paint_scene() pastes the illustration when one exists and falls back
 to the original code-drawn scene otherwise. The diagram versions
 remain in the code as the fallback. Text-fit audit re-run clean;
 two renders byte-identical.
+
+### Formula round (same day, after the gap analysis)
+
+Applied the GAP-1205 formula: nameplate now THE WORLD IN ONE DAY;
+timeline rebuilt as one chronological "SATURDAY IN UTC" line; the
+numbers band's second stat is now the 28th Zaporizhzhia NPP blackout
+(IAEA); Delhi demoted to the ALSO briefs and KZN gales promoted to
+pictured card 5 with its own generated storm scene (Durban pin);
+the F-16 scene brightened; the exclusions moved into a red-boxed
+DATE CHECK footer headline. A self-check caught KZN listed in both
+the pictured row and ALSO; the brief was removed, so the counts stay
+29 stories / 13 pictured / 16 briefs. Two renders byte-identical.

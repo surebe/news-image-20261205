@@ -41,7 +41,7 @@ MAX_BYTES = 1_048_576
 
 # ---------------------------------------------------------------- content
 
-PAPER_NAME = "THE WORLD TODAY"
+PAPER_NAME = "THE WORLD IN ONE DAY"
 DAY_LINE = "Saturday 5 December 2026"
 TICKER = ("Gambia votes on Barrow's third term · Ukraine all-day power cuts · "
           "F-16 down off Iran · Fort Hood execution today · Bitcoin below $50,000")
@@ -50,12 +50,12 @@ MASTHEAD_R2 = "EVERY STORY SOURCED · ALL DATED"
 
 # (day-part, event) — the timeline strip under the numbers band.
 TIMELINE = [
-    ("OVERNIGHT", "F-16 down off Iran; pilot rescued"),
-    ("03:00 UTC", "Bitcoin slides under $50,000"),
-    ("08:00 GMT", "Gambia polls open"),
-    ("12:30 GMT", "Chelsea host Liverpool"),
-    ("17:00 GMT", "Gambia polls close"),
-    ("19:00 UTC", "Fort Hood execution, 1 p.m. CT"),
+    ("OVERNIGHT", "F-16 down; pilot saved"),
+    ("03:00", "Bitcoin under $50,000"),
+    ("08:00", "Gambia polls open"),
+    ("12:30", "Chelsea host Liverpool"),
+    ("17:00", "Gambia polls close"),
+    ("19:00", "Fort Hood execution"),
 ]
 
 # (slug, chip, tag, headline, summary, why, source, status) — the big cards.
@@ -86,10 +86,10 @@ SMALL = [
      "F-16 down off Iran; pilot rescued by drone boat",
      "A US F-16 went down near the strait on Friday; a drone boat picked up the pilot.",
      "PILOT SAVED", "WSJ · Reuters", "CLAIM"),
-    ("delhi", "INDIA · DIPLOMACY",
-     "Putin and Modi sign deals in Delhi",
-     "On day two in Delhi, Putin signs a string of deals and pledges steady Russian fuel.",
-     "DAY TWO IN DELHI", "Reuters", "CONFIRMED"),
+    ("kzn", "S. AFRICA · WEATHER",
+     "Gales and hail batter KwaZulu-Natal coast",
+     "Severe storms felled trees, ripped roofs and collapsed walls along the KZN coast.",
+     "SEVERE STORMS", "SAWS · SABC · Citizen", "CONFIRMED"),
     ("riyadh", "SAUDI ARABIA · MISSILE DEFENCE",
      "Saudis destroy Houthi missile aimed at Riyadh",
      "The coalition said early Saturday it shot down a Houthi ballistic missile on Riyadh.",
@@ -130,7 +130,7 @@ SMALL = [
 # badges ride clear with leader lines in draw_map().
 PINS = [
     (1, -16.6, 13.45), (2, 30.5, 50.4), (3, -97.78, 31.13),
-    (4, 56.25, 26.57), (5, 77.2, 28.6), (6, 46.7, 24.6),
+    (4, 56.25, 26.57), (5, 31.02, -29.85), (6, 46.7, 24.6),
     (7, -122.4, 37.8), (8, 51.53, 25.29), (9, 72.88, 19.08),
     (10, 151.21, -33.87), (11, -17.0, 19.0), (12, 6.14, 46.20),
     (13, -69.74, 9.04),
@@ -139,7 +139,7 @@ PINS = [
 # (big figure, label) — the day in numbers panel.
 NUMBERS = [
     ("1.15M", "Gambia voters today · IEC"),
-    ("40,500", "without heat in Kherson · Ukrenergo"),
+    ("28TH", "Zaporizhzhia NPP blackout; all-day cuts · IAEA"),
     ("65 YRS", "since last US military execution"),
     ("6,750", "Doha Forum delegates · QNA"),
     ("<$50K", "Bitcoin, two-year low · WSJ"),
@@ -166,8 +166,8 @@ ALSO = [
     ("Kyiv holds the line at Pokrovsk, Syrskii says", "Ukraine military"),
     ("UAE hosts Greece's PM in Abu Dhabi today", "Reuters diary"),
     ("US eases Lukoil station rules abroad", "US Treasury · RSOE"),
+    ("Putin and Modi sign deals on day two in Delhi", "Reuters"),
     ("Bolivia diesel-subsidy strike hits day six", "Infobae · ANF"),
-    ("Gales and hail batter KwaZulu-Natal coast", "SAWS · Citizen"),
     ("Meloni gives keynote at Rome Atreju rally", "Atreju · Guardian"),
     ("16 UEFA sides play 2027 World Cup deciders", "UEFA · FIFA"),
     ("Ukraine says it hit Stavropol chemical plant", "Ukraine Gen. Staff"),
@@ -181,11 +181,11 @@ ALSO = [
 ALSO_LEGEND = ("CHIPS: CONFIRMED = 2+ WIRES · OFFICIAL = AN ACT · "
                "REPORTED = 1 WIRE · CLAIM = A CLAIM · TODAY = SET FOR 5 DEC")
 
-FOOTER1 = ("DATE CHECK — every story first reported Sat 5 Dec 2026 · "
-           "Pictures are editorial illustrations made for this page, not news photographs.")
-FOOTER2 = ("NOT 5 DECEMBER, SO LEFT OUT: Cuba leaflets (4 Dec) · Holiday pardon (4 Dec) · "
+FOOTER1 = ("NOT 5 DECEMBER, SO LEFT OUT: Cuba leaflets (4 Dec) · Holiday pardon (4 Dec) · "
            "Sarov blast (4 Dec) · Payrolls −6,000 (4 Dec) · Bolton jailed (4 Dec) · "
            "Kyiv Fri strike (4 Dec) · Papua toll 62 (4 Dec) · Horn appeal (2 Dec)")
+FOOTER2 = ("DATE CHECK — every story first reported Sat 5 Dec 2026 · "
+           "Pictures are editorial illustrations made for this page, not news photographs.")
 
 # ---------------------------------------------------------------- palette
 
@@ -924,9 +924,9 @@ def draw_data(page, slug, x, y, w):
     elif slug == "f16":
         page.text(x, y + 1, "CAUSE UNCLEAR", fb8, RED)
         page.text(x + 76, y + 1, "· SHOT DOWN?", fb8, INK)
-    elif slug == "delhi":
-        page.text(x, y + 1, "DEALS SIGNED", fb8, RED)
-        page.text(x + 60, y + 1, "· FUEL PLEDGE", fb8, INK)
+    elif slug == "kzn":
+        page.text(x, y + 1, "TREES FELLED", fb8, RED)
+        page.text(x + 62, y + 1, "· ROOFS RIPPED", fb8, INK)
     elif slug == "riyadh":
         page.text(x, y + 1, "BALLISTIC", fb8, RED)
         page.text(x + 48, y + 1, "· DOWNED EARLY SAT", fb8, INK)
@@ -1116,19 +1116,20 @@ def render_page():
             page.text(cx + 2, ly, ln, labf, INK)
             ly += 9
 
-    # ---- timeline strip (two rows of three day-parts) -------------------
+    # ---- timeline strip (one chronological line, all UTC) ---------------
     ty = 162
     page.rect(M - 4, ty, CW + 8, 30, CARD)
     page.d.rectangle([X(M - 4), X(ty), X(M - 4 + CW + 8), X(ty + 30)],
                      outline=LINE, width=X(1))
-    colw = CW / 3
+    tf = F["sans_b"](8.5)
+    page.text(M + 6, ty + 10, "SATURDAY IN UTC", tf, RED)
+    tx = M + 6 + page.twidth("SATURDAY IN UTC", tf) + 14
+    slot = (M + CW - 4 - tx) / len(TIMELINE)
     for i, (part, event) in enumerate(TIMELINE):
-        c, r = i % 3, i // 3
-        x = M + c * colw
-        y = ty + 5 + r * 13
-        page.text(x + 6, y, part, F["sans_b"](8), RED)
-        ex = x + 6 + page.twidth(part, F["sans_b"](8)) + 5
-        page.text(ex, y, event, F["sans"](8.5), INK)
+        x = tx + i * slot
+        page.text(x, ty + 10, part, F["sans_b"](8), RED)
+        ex = x + page.twidth(part, F["sans_b"](8)) + 4
+        page.text(ex, ty + 10, event, F["sans"](8.5), INK)
 
     # ---- three big cards --------------------------------------------------
     by = 196
@@ -1254,8 +1255,12 @@ def render_page():
     also_bottom = iy + per_col * 13.5
 
     # ---- footer ------------------------------------------------------------------
-    page.text_center(PAGE / 2, also_bottom + 3, FOOTER1, F["sans_b"](8.5), GREY)
-    page.text_center(PAGE / 2, also_bottom + 15, FOOTER2, F["sans_b"](8.5), GREY)
+    page.d.rectangle([X(M - 4), X(also_bottom + 1), X(M - 4 + CW + 8),
+                      X(also_bottom + 14)], outline=RED, width=X(1.2))
+    page.text(M + 2, also_bottom + 4, "DATE CHECK — ", F["sans_b"](8.5), RED)
+    fx = M + 2 + page.twidth("DATE CHECK — ", F["sans_b"](8.5))
+    page.text(fx, also_bottom + 4, FOOTER1, F["sans_b"](8.5), INK)
+    page.text_center(PAGE / 2, also_bottom + 17, FOOTER2, F["sans"](8), GREY)
 
     img = page.img.resize((PAGE, PAGE), Image.LANCZOS)
     for q in (88, 82, 76, 70, 64, 58):
