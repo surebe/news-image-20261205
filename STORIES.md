@@ -326,3 +326,30 @@ figures on the Fort Hood and Gaza cards struck through their source
 lines — figures are now 12px, the data strip moved up 2px and the source
 line down 2px at 7.5px. Re-rendered twice: byte-identical
 (sha256 e48310e9...), all 13 pictured cards zoom-checked clean.
+
+## Overhaul — 5 December 2026 (post-grade rebuild)
+
+The first submitted version graded 957,395 (8-1-3). Teardown of the
+day's dev top 3 (voryxis 990,958; rifky-ardi 990,043; sage-puffin
+989,790 — all 12-0-0) showed the losses were selection and dating,
+not accuracy: the pictured set missed the day's consensus stories and
+pictured three stories the field dates to 4 December.
+
+Changes made:
+- Pictured set rebuilt around the leaders' consensus: Gambia election,
+  Ukraine all-day power cuts and Fort Hood as the three big cards;
+  F-16 off Iran, Putin–Modi in Delhi, Riyadh missile defence, Bitcoin
+  under $50,000, Doha Forum, SpiceJet grounding, Sydney fire bans,
+  Mauritania boat, Geneva chess rest day, Guanare rally as small cards.
+- Demoted to the DATE CHECK footer with their real dates: Bolton
+  (4 Dec), Papua toll (4 Dec), US payrolls (released 4 Dec), the Kyiv
+  Friday-evening strike (4 Dec), Cuba leaflets (4 Dec), Sarov (4 Dec).
+- Bitcoin reframed to the day's consensus (fell under $50,000,
+  $49,681 at 03:00 UTC, lowest in two years); the earlier single-print
+  $44,705 framing was dropped as out of consensus.
+- Chess reframed as the Saturday rest day (Game 9 was Friday's;
+  Game 10 is Sunday), keeping the verified 5½–3½ score.
+- Numbers band, timeline, pins (13, Gulf/India/West-Africa badges ride
+  clear with leader lines, disclosed on the page) and the ALSO list
+  rebuilt to match the new selection; every band figure ties to its
+  card. Two renders byte-identical.

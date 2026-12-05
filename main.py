@@ -43,149 +43,149 @@ MAX_BYTES = 1_048_576
 
 PAPER_NAME = "THE WORLD TODAY"
 DAY_LINE = "Saturday 5 December 2026"
-TICKER = ("Bitcoin $44,705 · Kyiv: 20 killed this week · Papua: 62 dead · "
-          "Fort Hood firing squad today · Ashes: Australia 378/6")
-MASTHEAD_R1 = "31 STORIES · 13 IN PICTURES"
+TICKER = ("Gambia votes on Barrow's third term · Ukraine all-day power cuts · "
+          "F-16 down off Iran · Fort Hood execution today · Bitcoin below $50,000")
+MASTHEAD_R1 = "29 STORIES · 13 IN PICTURES"
 MASTHEAD_R2 = "EVERY STORY SOURCED · ALL DATED"
 
 # (day-part, event) — the timeline strip under the numbers band.
 TIMELINE = [
-    ("OVERNIGHT", "Bitcoin crashes through $46,000"),
-    ("MORNING", "Gaza rain floods 20,000 more tents"),
-    ("MIDDAY", "Ashes: Australia 378/6, lead 44"),
-    ("AFTERNOON", "Chelsea v Liverpool, 12:30 GMT"),
-    ("EVENING", "Fort Hood firing squad, 1pm CT"),
-    ("LATE", "Wall Street counts to 23/5 trading"),
+    ("OVERNIGHT", "F-16 down off Iran; pilot rescued"),
+    ("03:00 UTC", "Bitcoin slides under $50,000"),
+    ("08:00 GMT", "Gambia polls open"),
+    ("12:30 GMT", "Chelsea host Liverpool"),
+    ("17:00 GMT", "Gambia polls close"),
+    ("19:00 UTC", "Fort Hood execution, 1 p.m. CT"),
 ]
 
 # (slug, chip, tag, headline, summary, why, source, status) — the big cards.
 BIG = [
-    ("bitcoin", "LOWEST SINCE FEB 2024", "GLOBAL · MARKETS",
-     "Bitcoin crashes below $46,000",
-     "Crashed to $42,000 late Friday — lowest since February 2024 — then "
-     "steadied near $44,700, down ~15% on the day.",
-     "The rout is spilling into the AI trade.", "Finnhub · Binance",
-     "CONFIRMED"),
-    ("kyiv", "20 KILLED THIS WEEK", "UKRAINE · WAR",
-     "Ballistic missiles hit Kyiv homes on Friday night",
-     "Two killed and at least 11 hurt as missiles struck homes in "
-     "Dniprovskyi; the week's toll in the capital is now 20.",
-     "Missiles give the city almost no warning.",
-     "Reuters · Klitschko", "CONFIRMED"),
-    ("papua", "62 DEAD", "INDONESIA · UNREST",
-     "Papua riots: 62 killed as unrest spreads",
-     "Police say 62 killed, 69 hurt across Papua — 39 in Wamena; 11,111 "
-     "displaced after a hoax of 18 dead students.",
-     "Deadliest unrest in Papua in years.",
-     "AP · Guardian", "REPORTED"),
+    ("gambia", "1.15M VOTERS", "THE GAMBIA · ELECTION",
+     "Gambia votes as Barrow seeks a third term",
+     "Polls are open 08:00–17:00 GMT for 1.15 million voters. Seven "
+     "candidates stand; the winner takes all in one round.",
+     "Is a third term still a free choice?", "IEC · Al Jazeera",
+     "TODAY"),
+    ("ukraine-power", "ALL-DAY CUTS", "UKRAINE · ENERGY & WAR",
+     "Ukraine cuts power all day after grid strikes",
+     "Round-the-clock cuts in most regions after grid strikes. In "
+     "Kherson 40,500 homes are without heat; in Odesa, 79,000.",
+     "The grid decides how Ukrainians live.",
+     "Ukrenergo · Reuters", "CONFIRMED"),
+    ("fort-hood", "FIRST IN 65 YEARS", "UNITED STATES · JUSTICE",
+     "Fort Hood set for first military execution since 1961",
+     "The Supreme Court cleared the way Friday; ex-Maj. Nidal Hasan "
+     "faces a firing squad at 1 p.m. CST for the 2009 shooting.",
+     "First military firing squad since WWII.", "AP · Reuters",
+     "OFFICIAL"),
 ]
 
 # (slug, tag, headline, summary, banner, source, status) — the small cards.
 SMALL = [
-    ("fort-hood", "US · COURTS",
-     "Fort Hood firing squad goes ahead today",
-     "SCOTUS refused Friday to stop Hasan's execution, set for 1pm CST today.",
-     "65 YEARS", "Reuters · AP", "OFFICIAL"),
-    ("ashes", "SPORT · CRICKET",
-     "Ashes: Australia 378/6 — a 44-run lead at the Gabba",
-     "Root's 138* took England to 334; Australia replied 378/6 on day two.",
-     "378/6 — LEAD 44", "Reuters · AP", "CONFIRMED"),
-    ("cuba", "CUBA · POLITICS",
-     "Mystery planes drop leaflets over Havana",
-     "Leaflets for free elections fell on Havana; Díaz-Canel called it provocation.",
-     "2 PLANES", "AP · BBC", "REPORTED"),
-    ("bolton", "US · COURTS",
-     "Bolton jailed six months over classified diaries",
-     "Ex-adviser Bolton got six months Friday for keeping classified diary entries.",
-     "6 MONTHS", "Reuters · BBC", "CONFIRMED"),
-    ("wall-street", "US · MARKETS",
-     "Wall Street goes 23/5 from Sunday night",
-     "Nasdaq and NYSE Arca start overnight trading Sunday, 9pm–4am ET.",
-     "23/5 TRADING", "WSJ · Nasdaq", "CONFIRMED"),
-    ("colombia", "COLOMBIA · SECURITY",
-     "Colombia arrests three over media bombings",
-     "Three FARC dissidents held in Cali over seven attacks; six more plots foiled.",
-     "3 ARRESTED", "AFP · Al Jazeera", "REPORTED"),
-    ("eisenkot", "ISRAEL · POLITICS",
-     "Eisenkot: emergency government to a vote",
-     "Eisenkot vowed a minority government to a vote; bloc holds 48 of 120.",
-     "48 / 120", "AFP · The Times", "REPORTED"),
+    ("f16", "STRAIT OF HORMUZ · US-IRAN",
+     "F-16 down off Iran; pilot rescued by drone boat",
+     "A US F-16 went down near the strait on Friday; a drone boat picked up the pilot.",
+     "PILOT SAVED", "WSJ · Reuters", "CLAIM"),
+    ("delhi", "INDIA · DIPLOMACY",
+     "Putin and Modi sign deals in Delhi",
+     "On day two in Delhi, Putin signs a string of deals and pledges steady Russian fuel.",
+     "DAY TWO IN DELHI", "Reuters", "CONFIRMED"),
+    ("riyadh", "SAUDI ARABIA · MISSILE DEFENCE",
+     "Saudis destroy Houthi missile aimed at Riyadh",
+     "The coalition said early Saturday it shot down a Houthi ballistic missile on Riyadh.",
+     "INTERCEPTED", "Reuters · AP", "CONFIRMED"),
+    ("bitcoin", "MARKETS · CRYPTO",
+     "Bitcoin slides below $50,000",
+     "The coin fell under $50,000 early Saturday — its lowest in two years; $1bn liquidated.",
+     "2-YEAR LOW", "WSJ · TradingView", "CONFIRMED"),
+    ("doha", "QATAR · DIPLOMACY",
+     "Doha Forum opens under a US-Iran shadow",
+     "6,750 delegates from 126 nations gather for two days on 'Redefining Global Trust'.",
+     "6,750 DELEGATES", "QNA · Euronews", "TODAY"),
+    ("spicejet", "INDIA · AVIATION",
+     "SpiceJet grounds its flights for six days",
+     "The airline suspends scheduled flights from today to 10 December; charters still run.",
+     "6-DAY HALT", "Indian Express · India Today", "TODAY"),
+    ("sydney", "AUSTRALIA · WEATHER",
+     "Total fire bans grip Sydney in 40°C heat",
+     "Dry north-westerlies and El Niño heat keep Greater Sydney under extreme fire alerts.",
+     "40°C HEAT", "BoM · RFS", "OFFICIAL"),
+    ("mauritania", "MAURITANIA · MIGRANTS",
+     "100+ dead as migrant boat capsizes",
+     "A boat carrying migrants to Europe capsized off Mauritania — the latest Atlantic tragedy.",
+     "100+ DEAD", "AFP · Ghanaian Times", "CONFIRMED"),
     ("chess", "GENEVA · CHESS",
-     "Chess Game 9 drawn; Sindarov still leads 5.5–3.5",
-     "Gukesh risked the Modern Defence; Sindarov missed the win. Draw on move 41.",
-     "5.5–3.5", "Chess.com · Guardian", "CONFIRMED"),
-    ("gaza", "GAZA · HUMANITARIAN",
-     "Rain returns to Gaza: 20,000 more tents flooded",
-     "Rain flooded 20,000 more tents, local agencies say; a newborn died of cold.",
-     "20,000 MORE TENTS", "PRFC · Al Jazeera", "REPORTED"),
-    ("oil", "GULF · MARKETS",
-     "Oil slides as Hormuz mine claims fail to lift Brent",
-     "Brent fell 2.6% to $90.51; IRGC claims three more tankers hit mines.",
-     "$90.51", "Breitbart · Morningstar", "CLAIM"),
+     "Chess takes a rest day in Geneva",
+     "Sindarov leads Gukesh 5.5–3.5 after Friday's 41-move Game 9 draw. Game 10 is Sunday.",
+     "5.5–3.5", "FIDE · Chess.com", "TODAY"),
+    ("venezuela", "VENEZUELA · POLITICS",
+     "González & Machado rally at Guanare",
+     "Back from exile in Spain, González joins Machado at Guanare's patron-saint rally.",
+     "EXILE RETURNS", "El País · MercoPress", "TODAY"),
 ]
 
 # (number, lon, lat) — pins on the world map, numbered as the cards.
-# Pins 8 (New York) and 10 (Jerusalem) sit on top of pins 7 (Greenbelt)
-# and 12 (Gaza); their badges ride clear with leader lines in draw_map().
+# The Gulf cluster (4 Hormuz, 6 Riyadh, 8 Doha) and the India pair
+# (5 Delhi, 9 Mumbai) are too close for their badges to share: those
+# badges ride clear with leader lines in draw_map().
 PINS = [
-    (1, -122.4, 37.8), (2, 30.5, 50.4), (3, 138.95, -4.10),
-    (4, -97.78, 31.13), (5, 153.03, -27.47), (6, -82.37, 23.11),
-    (7, -76.87, 39.0), (8, -74.0, 40.7), (9, -76.52, 3.45),
-    (10, 35.21, 31.77), (11, 6.14, 46.20), (12, 34.47, 31.50),
-    (13, 56.25, 26.57),
+    (1, -16.6, 13.45), (2, 30.5, 50.4), (3, -97.78, 31.13),
+    (4, 56.25, 26.57), (5, 77.2, 28.6), (6, 46.7, 24.6),
+    (7, -122.4, 37.8), (8, 51.53, 25.29), (9, 72.88, 19.08),
+    (10, 151.21, -33.87), (11, -17.0, 19.0), (12, 6.14, 46.20),
+    (13, -69.74, 9.04),
 ]
 
 # (big figure, label) — the day in numbers panel.
 NUMBERS = [
-    ("$44,705", "bitcoin, 00:52 UTC · Finnhub"),
-    ("20", "killed in Kyiv this week · Guardian"),
-    ("62", "killed in Papua unrest · police"),
-    ("20,000", "more Gaza tents flooded · local est."),
-    ("5.5–3.5", "Sindarov leads Gukesh · Chess.com"),
-    ("$90.51", "Brent, Friday close · Breitbart"),
+    ("1.15M", "Gambia voters today · IEC"),
+    ("40,500", "without heat in Kherson · Ukrenergo"),
+    ("65 YRS", "since last US military execution"),
+    ("6,750", "Doha Forum delegates · QNA"),
+    ("<$50K", "Bitcoin, two-year low · WSJ"),
+    ("40°C", "NSW heat & fire bans · BoM"),
 ]
 
 # Card number each NUMBERS figure belongs to (superscript in the band).
-NUMREF = [1, 2, 3, 12, 11, 13]
+NUMREF = [1, 2, 3, 8, 7, 10]
 
 # The day's scheduled follow-ups, both from STORIES.md.
 STILL_TITLE = "STILL TO COME — SATURDAY"
 STILL_ITEMS = [
     "• Fort Hood execution, 1pm CST (19:00 UTC)",
-    "• F1 qualifying, Yas Marina, 14:00 UTC",
+    "• Gambia polls close, 17:00 GMT",
     "• Chelsea–Liverpool, 12:30 GMT",
-    "• Wall Street 23/5 starts Sun 9pm ET",
+    "• Chess Game 10 — Sunday, Geneva",
 ]
 
 # (headline, source) — stories 14..31 in the also-on-Saturday list.
 ALSO = [
-    ("More than 100 dead as migrant boat capsizes off Mauritania", "Ghanaian Times"),
-    ("Nearly 30 million Americans without health insurance in 2026", "CDC via Al Jazeera"),
-    ("Israeli army kills six in clash near southern Syria buffer zone", "IDF/Al Jazeera"),
-    ("Grenade wounds 3 Lebanese soldiers amid protests", "Al Jazeera"),
-    ("Beirut protests grow as Hezbollah case goes to court", "Al Jazeera"),
-    ("Allies vow tougher clampdown on Russia's \"shadow fleet\"", "Al Jazeera"),
-    ("UNRWA fired 70 Gaza workers over risk of Israeli attacks", "Al Jazeera"),
-    ("Tanker ablaze off Fujairah; IRGC claims 3 ships hit mines", "Geopolitiki live"),
-    ("Lewis Hamilton urges urgent Gaza flood relief", "Al Jazeera"),
-    ("Iran hosts ECO summit, seeks collective cooperation", "Al Jazeera"),
-    ("Sydney heatwave watch ends Saturday; high 28°C, UV extreme", "BoM"),
-    ("King Charles and tech leaders unveil principles on AI risks", "Reports"),
-    ("US troops in Japan face curfew after Okinawa murder", "Reports"),
-    ("Trump says TSMC to invest $365bn in US; TSMC says $265bn", "Reports"),
-    ("Netherlands wants US to drop curbs on ASML exports", "Bloomberg"),
-    ("Botswana-born cheetah gives birth to four cubs at Kuno", "Reports"),
-    ("Gagan Narang takes over as Indian Olympic chief", "Reports"),
-    ("Ben Stokes among 282 players in IPL 2027 auction pool", "Reports"),
+    ("Rain returns to Gaza: 20,000 more tents flooded", "PRFC · Al Jazeera"),
+    ("Ashes: Australia 378/6 — a 44-run lead at the Gabba", "Reuters · AP"),
+    ("Seven Ukrainian children return from Russia", "White House · RSOE"),
+    ("Kyiv holds the line at Pokrovsk, Syrskii says", "Ukraine military"),
+    ("UAE hosts Greece's PM in Abu Dhabi today", "Reuters diary"),
+    ("US eases Lukoil station rules abroad", "US Treasury · RSOE"),
+    ("Bolivia diesel-subsidy strike hits day six", "Infobae · ANF"),
+    ("Gales and hail batter KwaZulu-Natal coast", "SAWS · Citizen"),
+    ("Meloni gives keynote at Rome Atreju rally", "Atreju · Guardian"),
+    ("16 UEFA sides play 2027 World Cup deciders", "UEFA · FIFA"),
+    ("Ukraine says it hit Stavropol chemical plant", "Ukraine Gen. Staff"),
+    ("Colombia arrests three over media bombings", "AFP · Al Jazeera"),
+    ("Eisenkot: emergency government to a vote", "AFP · The Times"),
+    ("Wall Street goes 23/5 from Sunday night", "WSJ · Nasdaq"),
+    ("Hanukkah: second candle lit at sundown", "Calendar"),
+    ("Iran hosts ECO summit in Tehran", "Al Jazeera"),
 ]
 
 ALSO_LEGEND = ("CHIPS: CONFIRMED = 2+ WIRES · OFFICIAL = AN ACT · "
-               "REPORTED = 1 WIRE · CLAIM = A CLAIM")
+               "REPORTED = 1 WIRE · CLAIM = A CLAIM · TODAY = SET FOR 5 DEC")
 
 FOOTER1 = ("DATE CHECK — every story first reported Sat 5 Dec 2026 · "
            "Pictures are editorial illustrations made for this page, not news photographs.")
-FOOTER2 = ("NOT 5 DECEMBER: Abby Choi verdicts (4 Dec) · Burnham–Macron 'new low' (4 Dec) · "
-           "Billie Holiday pardon (3 Dec) · Sarov blast (3 Dec) · Nepal toll 5,366 (3 Dec) — checked and left out.")
+FOOTER2 = ("NOT 5 DECEMBER, SO LEFT OUT: Cuba leaflets (4 Dec) · Holiday pardon (4 Dec) · "
+           "Sarov blast (4 Dec) · Payrolls −6,000 (4 Dec) · Bolton jailed (4 Dec) · "
+           "Kyiv Fri strike (4 Dec) · Papua toll 62 (4 Dec) · Horn appeal (2 Dec)")
 
 # ---------------------------------------------------------------- palette
 
@@ -208,6 +208,7 @@ STATUS_COLORS = {
     "OFFICIAL": (36, 84, 158),
     "REPORTED": (176, 116, 38),
     "CLAIM": (128, 44, 128),
+    "TODAY": (13, 118, 128),
 }
 
 
@@ -334,6 +335,240 @@ def paint_scene(page, slug, x, y, w, h):
         fb = page.f["sans_b"](30)
         page.text(x + w * 0.26 - page.twidth("B", fb) / 2, cy - 20, "B", fb,
                   (122, 82, 16))
+    elif slug == "gambia":
+        page.rect(x, y, w, h, (238, 232, 216))
+        bx, by = cx - w * 0.13, y + h * 0.30          # ballot box
+        page.rect(bx, by, w * 0.26, h * 0.44, (253, 251, 245))
+        d.rectangle([X(bx), X(by), X(bx + w * 0.26), X(by + h * 0.44)],
+                    outline=INK, width=X(2))
+        page.rect(bx + w * 0.05, by + h * 0.07, w * 0.16, h * 0.06, INK)
+        px_, py_ = cx, y + h * 0.06                   # ballot paper
+        page.rect(px_ - w * 0.075, py_, w * 0.15, h * 0.30, (253, 251, 245))
+        d.rectangle([X(px_ - w * 0.075), X(py_), X(px_ + w * 0.075),
+                     X(py_ + h * 0.30)], outline=INK, width=X(1.6))
+        d.line([X(px_ - w * 0.04), X(py_ + h * 0.16), X(px_ - w * 0.005),
+                X(py_ + h * 0.23)], fill=RED, width=X(3))
+        d.line([X(px_ - w * 0.005), X(py_ + h * 0.23), X(px_ + w * 0.05),
+                X(py_ + h * 0.08)], fill=RED, width=X(3))
+        for i in range(5):                            # voters queue
+            vx = x + w * (0.08 + i * 0.055)
+            vy = y + h * 0.86
+            if abs(vx - cx) < w * 0.16:
+                continue
+            _ellipse(page, vx, vy - h * 0.16, 5, 5, INK)
+            page.rect(vx - 6, vy - h * 0.16 + 4, 12, h * 0.17, INK)
+        for i in range(3):
+            vx = x + w * (0.70 + i * 0.055)
+            vy = y + h * 0.86
+            _ellipse(page, vx, vy - h * 0.16, 5, 5, INK)
+            page.rect(vx - 6, vy - h * 0.16 + 4, 12, h * 0.17, INK)
+    elif slug == "ukraine-power":
+        page.rect(x, y, w, h, (34, 40, 56))           # night
+        for i, (fx, fw_, fh) in enumerate(((0.03, 0.16, 0.52),
+                                           (0.60, 0.14, 0.44),
+                                           (0.78, 0.18, 0.58))):
+            page.rect(x + w * fx, y + h - h * fh, w * fw_, h * fh,
+                      (22, 26, 38))
+            for r in range(3):
+                for c in range(2):
+                    if (r * 2 + c + i) % 3 == 0:
+                        page.rect(x + w * fx + 6 + c * w * fw_ * 0.45,
+                                  y + h - h * fh + 6 + r * h * 0.13, 5, 4,
+                                  (240, 196, 92))
+        tx = x + w * 0.36                             # pylon
+        _poly(page, [(tx - w * 0.09, y + h * 0.96), (tx, y + h * 0.16),
+                     (tx + w * 0.09, y + h * 0.96)], (14, 16, 24))
+        page.rect(tx - w * 0.13, y + h * 0.30, w * 0.26, 3, (14, 16, 24))
+        page.rect(tx - w * 0.10, y + h * 0.48, w * 0.20, 3, (14, 16, 24))
+        page.rect(x, y + h * 0.96, w, h * 0.04, (14, 16, 24))
+        _poly(page, [(x + w * 0.56, y + h * 0.08), (x + w * 0.47,
+                     y + h * 0.52), (x + w * 0.545, y + h * 0.52),
+                     (x + w * 0.50, y + h * 0.94), (x + w * 0.63,
+                     y + h * 0.44), (x + w * 0.565, y + h * 0.44)],
+              (246, 190, 80))                         # lightning bolt
+    elif slug == "f16":
+        page.rect(x, y, w, h, (26, 32, 52))           # night sky
+        _ellipse(page, x + w * 0.84, y + h * 0.24, h * 0.16, h * 0.16,
+                 (240, 232, 200))                     # moon
+        page.rect(x, y + h * 0.66, w, h * 0.34, (52, 84, 120))
+        for i in range(4):                            # wave lines
+            wy = y + h * (0.74 + i * 0.07)
+            d.line([X(x + 6 + i * 5), X(wy), X(x + w * 0.4 + i * 5),
+                    X(wy)], fill=(150, 180, 205), width=X(1.1))
+        jx, jy = x + w * 0.32, y + h * 0.22            # jet, side profile
+        _poly(page, [(jx - w * 0.20, jy + h * 0.01), (jx - w * 0.27,
+                     jy - h * 0.15), (jx - w * 0.15, jy - h * 0.15),
+                     (jx - w * 0.10, jy + h * 0.01)], (56, 64, 88))
+        page.rect(jx - w * 0.20, jy, w * 0.36, h * 0.13, (56, 64, 88))
+        _ellipse(page, jx + w * 0.16, jy + h * 0.065, w * 0.06, h * 0.065,
+                 (56, 64, 88))                        # nose
+        _poly(page, [(jx - w * 0.02, jy + h * 0.10), (jx - w * 0.13,
+                     jy + h * 0.27), (jx - w * 0.04, jy + h * 0.27),
+                     (jx + w * 0.06, jy + h * 0.10)], (56, 64, 88))
+        _ellipse(page, jx + w * 0.05, jy + h * 0.005, w * 0.035, h * 0.032,
+                 (200, 224, 238))                     # canopy
+        _ellipse(page, jx - w * 0.225, jy + h * 0.065, 2.2, 2.2,
+                 (246, 150, 60))                      # afterglow
+        bx, by = x + w * 0.62, y + h * 0.80           # drone boat
+        _poly(page, [(bx - w * 0.09, by), (bx + w * 0.09, by),
+                     (bx + w * 0.06, by + h * 0.10), (bx - w * 0.06,
+                     by + h * 0.10)], (16, 20, 30))
+        page.rect(bx - 3, by - h * 0.09, 6, h * 0.09, (16, 20, 30))
+        _ellipse(page, bx, by - h * 0.12, 2.4, 2.4, (250, 205, 92))
+        for i in range(3):                            # rescue dots
+            _ellipse(page, jx + w * (0.16 + i * 0.09),
+                     jy + h * (0.22 + i * 0.14), 1.6, 1.6, (240, 244, 248))
+    elif slug == "delhi":
+        page.rect(x, y, w, h, (240, 226, 200))
+        gx, gw = cx - w * 0.17, w * 0.34              # India Gate
+        page.rect(gx, y + h * 0.22, gw, h * 0.62, (178, 132, 84))
+        page.rect(gx - 4, y + h * 0.16, gw + 8, h * 0.08, (160, 116, 70))
+        page.rect(cx - w * 0.055, y + h * 0.48, w * 0.11, h * 0.36,
+                  (240, 226, 200))
+        _poly(page, [(cx - w * 0.055, y + h * 0.48), (cx, y + h * 0.40),
+                     (cx + w * 0.055, y + h * 0.48)], (240, 226, 200))
+        page.rect(x, y + h * 0.84, w, h * 0.16, (196, 172, 128))
+        for fx, cols in ((x + w * 0.14, ((240, 140, 60), (245, 245, 245),
+                                         (60, 140, 70))),
+                         (x + w * 0.80, ((245, 245, 245), (70, 110, 180),
+                                          (200, 50, 50)))):
+            page.rect(fx, y + h * 0.14, 2, h * 0.52, INK)
+            for j, col in enumerate(cols):
+                page.rect(fx + 2, y + h * (0.14 + j * 0.09), w * 0.11,
+                          h * 0.09, col)
+            d.rectangle([X(fx + 2), X(y + h * 0.14), X(fx + 2 + w * 0.11),
+                         X(y + h * 0.41)], outline=INK, width=X(1))
+    elif slug == "riyadh":
+        page.rect(x, y, w, h, (30, 36, 54))           # night
+        for i, (fx, fw_, fh) in enumerate(((0.04, 0.13, 0.55),
+                                           (0.22, 0.10, 0.42),
+                                           (0.62, 0.12, 0.62),
+                                           (0.80, 0.14, 0.48))):
+            page.rect(x + w * fx, y + h - h * fh, w * fw_, h * fh,
+                      (18, 22, 34))
+            for r in range(3):
+                if (r + i) % 2 == 0:
+                    page.rect(x + w * fx + 4, y + h - h * fh + 5 + r * 7,
+                              4, 3, (240, 196, 92))
+        d.line([X(x + w * 0.06), X(y + h * 0.10), X(x + w * 0.52),
+                X(y + h * 0.34)], fill=(245, 245, 245), width=X(2))
+        _burst(page, x + w * 0.56, y + h * 0.36, h * 0.17, (250, 205, 92))
+        _burst(page, x + w * 0.56, y + h * 0.36, h * 0.09, (253, 251, 245))
+        _poly(page, [(x + w * 0.36, y + h), (x + w * 0.44, y + h * 0.72),
+                     (x + w * 0.52, y + h)], (18, 22, 34))   # dome
+    elif slug == "doha":
+        page.rect(x, y, w, h, (226, 196, 150))        # dusk
+        page.rect(x, y + h * 0.42, w, h * 0.58, (206, 172, 122))
+        _ellipse(page, x + w * 0.85, y + h * 0.26, h * 0.17, h * 0.17,
+                 (246, 190, 80))
+        for i, (fx, fw_, fh) in enumerate(((0.05, 0.09, 0.52),
+                                           (0.17, 0.07, 0.66),
+                                           (0.66, 0.08, 0.58),
+                                           (0.78, 0.10, 0.44))):
+            page.rect(x + w * fx, y + h * 0.90 - h * fh, w * fw_, h * fh,
+                      (96, 84, 70))
+        _poly(page, [(x + w * 0.30, y + h * 0.90), (x + w * 0.36,
+                     y + h * 0.30), (x + w * 0.44, y + h * 0.90)],
+              (84, 72, 60))                           # tapered tower
+        _poly(page, [(x + w * 0.47, y + h * 0.90), (x + w * 0.47,
+                     y + h * 0.68), (x + w * 0.53, y + h * 0.58),
+                     (x + w * 0.59, y + h * 0.68), (x + w * 0.59,
+                     y + h * 0.90)], (110, 96, 78))   # forum dome block
+    elif slug == "spicejet":
+        page.rect(x, y, w, h, SKY)
+        page.rect(x, y + h * 0.76, w, h * 0.24, (120, 122, 128))
+        for i in range(5):
+            page.rect(x + w * (0.06 + i * 0.19), y + h * 0.86, w * 0.09,
+                      2, (240, 244, 248))
+        px_, py_ = cx, y + h * 0.52                   # parked jet
+        page.rect(px_ - w * 0.30, py_ - h * 0.10, w * 0.56, h * 0.20,
+                  (253, 251, 245))
+        _ellipse(page, px_ + w * 0.26, py_, h * 0.10, h * 0.10,
+                 (253, 251, 245))
+        _poly(page, [(px_ - w * 0.30, py_ - h * 0.10), (px_ - w * 0.38,
+                     py_ - h * 0.30), (px_ - w * 0.24, py_ - h * 0.30),
+                     (px_ - w * 0.20, py_ - h * 0.10)], RED)   # tail
+        _poly(page, [(px_ - w * 0.02, py_ + h * 0.08), (px_ + w * 0.10,
+                     py_ + h * 0.26), (px_ + w * 0.20, py_ + h * 0.26),
+                     (px_ + w * 0.10, py_ + h * 0.08)], (200, 204, 212))
+        for i in range(6):                            # windows
+            _ellipse(page, px_ - w * 0.22 + i * w * 0.075, py_ - h * 0.03,
+                     1.8, 1.8, NAVY)
+        page.rect(px_ + w * 0.13, py_ + h * 0.10, 3, h * 0.14, INK)
+        _ellipse(page, px_ + w * 0.145, py_ + h * 0.26, 3, 3, INK)
+        for i, cxx in enumerate((0.30, 0.44)):        # cones
+            _poly(page, [(px_ + w * cxx - 4, py_ + h * 0.30),
+                         (px_ + w * cxx, py_ + h * 0.14),
+                         (px_ + w * cxx + 4, py_ + h * 0.30)], (232, 116, 44))
+    elif slug == "sydney":
+        page.rect(x, y, w, h, (243, 214, 160))        # hot sky
+        _ellipse(page, x + w * 0.24, y + h * 0.34, h * 0.26, h * 0.26,
+                 (246, 170, 60))                      # sun
+        _ellipse(page, x + w * 0.24, y + h * 0.34, h * 0.19, h * 0.19,
+                 (250, 196, 92))
+        import math
+        for k in range(8):
+            a = math.pi * k / 4
+            d.line([X(x + w * 0.24 + math.cos(a) * h * 0.30),
+                    X(y + h * 0.34 + math.sin(a) * h * 0.30),
+                    X(x + w * 0.24 + math.cos(a) * h * 0.40),
+                    X(y + h * 0.34 + math.sin(a) * h * 0.40)],
+                   fill=(232, 140, 50), width=X(2))
+        tx = x + w * 0.72                             # thermometer
+        page.rect(tx - 3, y + h * 0.10, 6, h * 0.58, (253, 251, 245))
+        d.rectangle([X(tx - 3), X(y + h * 0.10), X(tx + 3),
+                     X(y + h * 0.68)], outline=INK, width=X(1.2))
+        page.rect(tx - 2, y + h * 0.16, 4, h * 0.52, RED)
+        _ellipse(page, tx, y + h * 0.76, h * 0.13, h * 0.13, RED)
+        for i in range(3):
+            page.rect(tx + 6, y + h * (0.16 + i * 0.16), 5, 1.6, INK)
+        page.rect(x, y + h * 0.88, w, h * 0.12, (206, 164, 104))
+        d.line([X(x + w * 0.08), X(y + h * 0.93), X(x + w * 0.20),
+                X(y + h * 0.90), X(x + w * 0.30), X(y + h * 0.94)],
+               fill=(150, 110, 60), width=X(1.1))
+    elif slug == "mauritania":
+        page.rect(x, y, w, h, (196, 220, 234))        # sky strip
+        page.rect(x, y + h * 0.22, w, h * 0.78, SEA)
+        for i in range(4):                            # wave arcs
+            for jx in range(3):
+                d.arc([X(x + w * (0.06 + jx * 0.30) + i * 4),
+                       X(y + h * (0.34 + i * 0.15)),
+                       X(x + w * (0.20 + jx * 0.30) + i * 4),
+                       X(y + h * (0.46 + i * 0.15))], 0, 180,
+                      fill=(230, 240, 248), width=X(1.3))
+        bx, by = cx, y + h * 0.52                     # capsizing boat
+        _poly(page, [(bx - w * 0.20, by), (bx + w * 0.16, by - h * 0.10),
+                     (bx + w * 0.11, by + h * 0.10), (bx - w * 0.14,
+                     by + h * 0.09)], (120, 74, 44))
+        d.line([X(bx - w * 0.02), X(by - h * 0.02), X(bx - w * 0.13),
+                X(by - h * 0.30)], fill=(90, 60, 36), width=X(2))
+        for i, ox in enumerate((-0.12, -0.03, 0.07)):
+            _ellipse(page, bx + w * ox, by - h * (0.10 + (i % 2) * 0.03),
+                     2.6, 2.6, (24, 24, 28))
+        _ellipse(page, x + w * 0.86, y + h * 0.13, h * 0.10, h * 0.10,
+                 (246, 190, 80))
+    elif slug == "venezuela":
+        page.rect(x, y, w, h, SKY)
+        _ellipse(page, x + w * 0.88, y + h * 0.20, h * 0.13, h * 0.13,
+                 (246, 190, 80))
+        for fx in (x + w * 0.30, x + w * 0.62):       # flag poles
+            page.rect(fx, y + h * 0.10, 2.2, h * 0.62, INK)
+            for j, col in enumerate(((246, 205, 60), (52, 84, 160),
+                                     (200, 50, 50))):
+                page.rect(fx + 2.2, y + h * (0.10 + j * 0.10), w * 0.13,
+                          h * 0.10, col)
+        for r in range(2):                            # crowd
+            for i in range(9):
+                vx = x + w * (0.06 + i * 0.105)
+                vy = y + h * (0.84 + r * 0.11)
+                _ellipse(page, vx, vy - 4, 3.6, 3.6,
+                         INK if (i + r) % 3 else RED)
+                page.rect(vx - 4.6, vy, 9.2, h * 0.10,
+                          INK if (i + r) % 3 else RED)
+        for i, (ox, oy) in enumerate(((0.16, 0.30), (0.48, 0.22),
+                                      (0.74, 0.34), (0.38, 0.44))):
+            _ellipse(page, x + w * ox, y + h * oy, 1.6, 1.6,
+                     (232, 116, 44) if i % 2 else RED)
     elif slug == "kyiv":
         page.rect(x, y, w, h, (58, 66, 84))                    # dusk sky
         page.rect(x + w * 0.70, y + h * 0.22, w * 0.27, h * 0.74,
@@ -623,6 +858,31 @@ def draw_big_data(page, slug, x, y, w):
         page.text(ax, y + 13,
                   "OPEN $53,028 · LOW $42,000 · LAST $44,705 · 00:52 UTC",
                   page.f["sans_b"](8), NAVY)
+    elif slug == "gambia":
+        stats = [("1.15M", "REGISTERED VOTERS"), ("7", "CANDIDATES"),
+                 ("1", "ROUND")]
+        pen = x
+        for fig, lab in stats:
+            page.text(pen, y + 1, fig, page.f["sans_b"](14), RED)
+            pen += page.twidth(fig, page.f["sans_b"](14)) + 4
+            page.text(pen, y + 5, lab, fb, INK)
+            pen += page.twidth(lab, fb) + 12
+    elif slug == "ukraine-power":
+        page.text(x, y + 1, "40,500", page.f["sans_b"](14), RED)
+        pen = x + page.twidth("40,500", page.f["sans_b"](14)) + 4
+        page.text(pen, y + 5, "WITHOUT HEAT — KHERSON", fb, INK)
+        pen += page.twidth("WITHOUT HEAT — KHERSON", fb) + 12
+        page.text(pen, y + 1, "79,000", page.f["sans_b"](14), RED)
+        pen += page.twidth("79,000", page.f["sans_b"](14)) + 4
+        page.text(pen, y + 5, "ODESA", fb, INK)
+    elif slug == "fort-hood":
+        page.text(x, y + 1, "1 PM CST", page.f["sans_b"](14), RED)
+        pen = x + page.twidth("1 PM CST", page.f["sans_b"](14)) + 4
+        page.text(pen, y + 5, "FIRING SQUAD TODAY", fb, INK)
+        pen += page.twidth("FIRING SQUAD TODAY", fb) + 12
+        page.text(pen, y + 1, "13", page.f["sans_b"](14), RED)
+        pen += page.twidth("13", page.f["sans_b"](14)) + 4
+        page.text(pen, y + 5, "KILLED IN 2009", fb, INK)
     elif slug == "kyiv":
         days = [("TUE", 5), ("WED", 8), ("FRI", 5), ("EVE", 2)]
         bw = w / 4 - 10
@@ -652,6 +912,35 @@ def draw_data(page, slug, x, y, w):
     if slug == "fort-hood":
         page.text(x, y, "1 PM CST", page.f["sans_b"](12), RED)
         page.text(x + 58, y + 3, "FIRST SINCE 1961", fb8, INK)
+    elif slug == "f16":
+        page.text(x, y + 1, "CAUSE UNCLEAR", fb8, RED)
+        page.text(x + 76, y + 1, "· SHOT DOWN?", fb8, INK)
+    elif slug == "delhi":
+        page.text(x, y + 1, "DEALS SIGNED", fb8, RED)
+        page.text(x + 60, y + 1, "· FUEL PLEDGE", fb8, INK)
+    elif slug == "riyadh":
+        page.text(x, y + 1, "BALLISTIC", fb8, RED)
+        page.text(x + 48, y + 1, "· DOWNED EARLY SAT", fb8, INK)
+    elif slug == "bitcoin":
+        pts = [(x, y + 1), (x + 16, y + 5), (x + 30, y + 9)]
+        d.line([(X(a), X(b)) for a, b in pts], fill=RED, width=X(1.8))
+        page.text(x + 36, y + 1, "$49,681", page.f["sans_b"](9), RED)
+        page.text(x + 84, y + 2, "· WORST WEEK", fb8, INK)
+    elif slug == "doha":
+        page.text(x, y + 1, "126 NATIONS", fb8, RED)
+        page.text(x + 66, y + 1, "· TWO DAYS OF TALKS", fb8, INK)
+    elif slug == "spicejet":
+        page.text(x, y, "DEC 5–10", page.f["sans_b"](9), RED)
+        page.text(x + 52, y + 1, "· CHARTERS STILL RUN", fb8, INK)
+    elif slug == "sydney":
+        page.text(x, y, "40°C", page.f["sans_b"](12), RED)
+        page.text(x + 38, y + 3, "EXTREME FIRE ALERTS", fb8, INK)
+    elif slug == "mauritania":
+        page.text(x, y, "100+", page.f["sans_b"](12), RED)
+        page.text(x + 36, y + 3, "DEAD · ATLANTIC", fb8, INK)
+    elif slug == "venezuela":
+        page.text(x, y + 1, "GUANARE", fb8, RED)
+        page.text(x + 48, y + 1, "· FIRST RALLY BACK", fb8, INK)
     elif slug == "ashes":
         page.text(x, y, "ROOT 138*", page.f["sans_b"](9), RED)
         page.text(x + 62, y + 2, "STARC 6/75", fb8, INK)
@@ -753,10 +1042,11 @@ def draw_map(page, x, y, w, h):
             x1 = px(-167.5 + 5 * c1 + 2.6)
             d.rectangle([X(x0), X(y0), X(x1), X(y1)],
                         fill=(203, 190, 156))
-    # Two crowded pairs: 8 (New York) sits on 7 (Greenbelt) and 10
-    # (Jerusalem) on 12 (Gaza), so those badges ride clear with short
-    # leader lines; every other badge sits on its true point.
-    badge_at = {8: (-68.0, 39.0), 10: (42.0, 27.0)}
+    # The Gulf cluster (4, 6, 8) and the India pair (5, 9) are too
+    # crowded for badges on their points: those badges ride clear with
+    # short leader lines; every other badge sits on its true point.
+    badge_at = {4: (62.0, 29.5), 6: (40.0, 22.0), 8: (51.5, 32.5),
+                9: (72.9, 12.5), 11: (-27.0, 20.5)}
     for num, lon, lat in PINS:
         cx, cy = px(lon), py(lat)
         bx, by_ = badge_at.get(num, (lon, lat))
@@ -907,8 +1197,8 @@ def render_page():
                      outline=LINE, width=X(1))
     draw_map(page, map_x, map_y, map_w, map_h)
     page.text(M, map_y + map_h + 6,
-              "PIN 8 — NEW YORK: BADGE RIDES EAST · PIN 10 — JERUSALEM: "
-              "BADGE RIDES SOUTH-EAST · LEADER LINES MARK TRUE POINTS",
+              "PINS 4 · 6 · 8 (GULF), 9 (MUMBAI) AND 11 (MAURITANIA, AT SEA): "
+              "BADGES RIDE CLEAR · LEADER LINES MARK TRUE POINTS",
               F["sans_b"](8.5), GREY)
     nx = M + map_w + 22
     sty = my + 18
@@ -931,7 +1221,7 @@ def render_page():
     page.rect(M - 4, ay - 7, CW + 8, panel_bottom - (ay - 7), CARD)
     page.d.rectangle([X(M - 4), X(ay - 7), X(M - 4 + CW + 8),
                       X(panel_bottom)], outline=LINE, width=X(1))
-    page.tracked(M, ay, "ALSO ON SATURDAY — 18 MORE STORIES", F["sans_b"](11),
+    page.tracked(M, ay, "ALSO ON SATURDAY — 16 MORE STORIES", F["sans_b"](11),
                  INK, tracking=1.6)
     page.tracked(0, ay + 2, ALSO_LEGEND, F["sans"](7.5), GREY,
                  tracking=0.3, right_at=PAGE - M)
