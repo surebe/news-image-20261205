@@ -295,3 +295,22 @@ as such on the page.
   south-east (Gaza is pin 12). Map badge radius 7; nearest badge
   centres: Jerusalem badge–Gaza 14.2 px, New York badge–Greenbelt
   16.3 px, Kyiv–Gaza 15.5 px — all clear of the 14 px diameter.
+
+## Catatan halaman (5 Des, sesudah cek render)
+- Judul ALSO dipangkas secukupnya supaya muat kolom (bukan cerita lain):
+  17 "Grenade wounds 3 Lebanese soldiers amid protests", 18 "Beirut protests
+  grow as Hezbollah case goes to court", 19 "Allies vow tougher clampdown on
+  Russia's "shadow fleet"", 21 "Tanker ablaze off Fujairah; IRGC claims 3
+  ships hit mines", 26 "US troops in Japan face curfew after Okinawa murder",
+  27 "Trump says TSMC to invest $365bn in US; TSMC says $265bn",
+  28 "Netherlands wants US to drop curbs on ASML exports",
+  29 "Botswana-born cheetah gives birth to four cubs at Kuno",
+  30 "Gagan Narang takes over as Indian Olympic chief". Judul lengkap tiap
+  cerita tetap seperti di bagian riset di atas.
+- Cacat yang ditemukan Lusia sendiri di cek render dan sudah diperbaiki:
+  label grafik bitcoin menimpa pita WHY; label "EVE 2" Kyiv ketutup chip
+  CONFIRMED; teks jam di scene Wall Street ketutup banner; 9 judul ALSO
+  meluber ke kolom sebelah/tepi halaman; pin Brisbane di luar daratan dan
+  sel Selandia Baru/Tasmania hilang di peta. Audit akhir: pin 13/13 di
+  daratan (pin 13 Hormuz memang di selat), pasangan badge terdekat 14,2 px
+  (diameter badge 14 px), render 2x byte-identical.
