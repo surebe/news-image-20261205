@@ -1205,10 +1205,6 @@ def render_page():
                       X(map_x + map_w + 4), X(map_y + map_h + 4)],
                      outline=LINE, width=X(1))
     draw_map(page, map_x, map_y, map_w, map_h)
-    page.text(M, map_y + map_h + 6,
-              "PINS 4 · 6 · 8 (GULF) AND 9 (MUMBAI): "
-              "BADGES RIDE CLEAR · LEADER LINES MARK TRUE POINTS",
-              F["sans_b"](8.5), GREY)
     nx = M + map_w + 22
     sty = my + 18
     page.rect(nx, sty, PAGE - M - nx, 90, CARD)
