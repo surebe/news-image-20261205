@@ -314,3 +314,15 @@ as such on the page.
   sel Selandia Baru/Tasmania hilang di peta. Audit akhir: pin 13/13 di
   daratan (pin 13 Hormuz memang di selat), pasangan badge terdekat 14,2 px
   (diameter badge 14 px), render 2x byte-identical.
+
+## Fix — 5 December 2026 (Lusia, on Udin's order)
+
+Two render defects found on Lusia's own pre-report check and fixed:
+(1) the chess scene's board was drawn 5x5 at w*0.11 per square (~105px in a
+64px scene box) and overflowed the banner into the headline, hiding its
+first words — the board is now 4 rows x 5 cols at 11px squares with the
+king and clock scaled to fit inside the scene box; (2) the 13px data
+figures on the Fort Hood and Gaza cards struck through their source
+lines — figures are now 12px, the data strip moved up 2px and the source
+line down 2px at 7.5px. Re-rendered twice: byte-identical
+(sha256 e48310e9...), all 13 pictured cards zoom-checked clean.

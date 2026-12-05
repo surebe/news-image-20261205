@@ -540,9 +540,9 @@ def paint_scene(page, slug, x, y, w, h):
         page.rect(cx - w * 0.30, y + h * 0.86, w * 0.60, h * 0.05, INK)
     elif slug == "chess":
         page.rect(x, y, w, h, (250, 247, 238))
-        sq = w * 0.11
+        sq = 11.0
         ox, oy = x + w * 0.06, y + h * 0.10
-        for r in range(5):
+        for r in range(4):
             for c in range(5):
                 if (r + c) % 2 == 0:
                     page.rect(ox + c * sq, oy + r * sq, sq, sq, NAVY)
@@ -550,14 +550,14 @@ def paint_scene(page, slug, x, y, w, h):
                     page.rect(ox + c * sq, oy + r * sq, sq, sq,
                               (226, 220, 204))
         kx, ky = ox + 2 * sq + sq / 2, oy + 2 * sq + sq / 2
-        _ellipse(page, kx, ky - 6, 6, 6, RED)                  # king
-        page.rect(kx - 8, ky, 16, 4, RED)
-        page.rect(kx - 5, ky + 4, 10, 10, RED)
-        page.rect(kx - 9, ky + 14, 18, 3, RED)
-        _ellipse(page, x + w * 0.80, y + h * 0.72, 4.5, 4.5, INK)
-        page.rect(x + w * 0.80 - 1, y + h * 0.72, 2, 12, INK)
-        d.line([X(x + w * 0.80), X(y + h * 0.72),
-                X(x + w * 0.80 + 8), X(y + h * 0.72 - 6)], fill=RED,
+        _ellipse(page, kx, ky - 4, 4.5, 4.5, RED)             # king
+        page.rect(kx - 6, ky, 12, 3, RED)
+        page.rect(kx - 4, ky + 3, 8, 7, RED)
+        page.rect(kx - 7, ky + 10, 14, 2.5, RED)
+        _ellipse(page, x + w * 0.80, y + h * 0.52, 4.5, 4.5, INK)
+        page.rect(x + w * 0.80 - 1, y + h * 0.52, 2, 9, INK)
+        d.line([X(x + w * 0.80), X(y + h * 0.52),
+                X(x + w * 0.80 + 8), X(y + h * 0.52 - 6)], fill=RED,
                width=X(1.8))
     elif slug == "gaza":
         page.rect(x, y, w, h, (168, 178, 188))                 # grey sky
@@ -650,8 +650,8 @@ def draw_data(page, slug, x, y, w):
     d = page.d
     fb8 = page.f["sans_b"](8)
     if slug == "fort-hood":
-        page.text(x, y, "1 PM CST", page.f["sans_b"](13), RED)
-        page.text(x + 62, y + 3, "FIRST SINCE 1961", fb8, INK)
+        page.text(x, y, "1 PM CST", page.f["sans_b"](12), RED)
+        page.text(x + 58, y + 3, "FIRST SINCE 1961", fb8, INK)
     elif slug == "ashes":
         page.text(x, y, "ROOT 138*", page.f["sans_b"](9), RED)
         page.text(x + 62, y + 2, "STARC 6/75", fb8, INK)
@@ -689,8 +689,8 @@ def draw_data(page, slug, x, y, w):
         page.text(x + 20, y + 1, "5.5–3.5", page.f["sans_b"](9), RED)
         page.text(x + 66, y + 2, "GAME 10 SUN", fb8, INK)
     elif slug == "gaza":
-        page.text(x, y, "20,000", page.f["sans_b"](13), RED)
-        page.text(x + 48, y + 3, "MORE TENTS", fb8, INK)
+        page.text(x, y, "20,000", page.f["sans_b"](12), RED)
+        page.text(x + 45, y + 3, "MORE TENTS", fb8, INK)
         page.text(x + 106, y + 3, "· 1.4M IN TENTS", page.f["sans"](8), GREY)
     elif slug == "oil":
         pts = [(x, y + 2), (x + 18, y + 8), (x + 30, y + 2)]
@@ -892,8 +892,8 @@ def render_page():
         for ln in page.wrap(summ, sf, sw - 12)[:2]:
             page.text(x + 6, ly, ln, sf, INK)
             ly += 10
-        draw_data(page, slug, x + 6, y + 127, sw - 12)
-        page.text(x + 6, y + 135, src_, F["sans"](8), GREY)
+        draw_data(page, slug, x + 6, y + 125, sw - 12)
+        page.text(x + 6, y + 137, src_, F["sans"](7.5), GREY)
         status_chip(page, x + sw - 6, y + 133, status, h=11)
 
     # ---- map band + still to come -------------------------------------------
