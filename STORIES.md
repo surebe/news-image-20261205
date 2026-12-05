@@ -1,0 +1,297 @@
+# STORIES — The World Today, Saturday 5 December 2026
+
+Every story on the page was first reported on **Saturday 5 December 2026**
+(in some time zone). Friday-evening UTC items that first reached the wires
+in Asia on Saturday morning count as the day's overnight news — each entry
+notes its publication time. Numbers on the page come only from this file.
+
+Status chips: **CONFIRMED** = several independent wires or an official
+statement carried by several wires · **OFFICIAL** = an act or announcement
+of a court, central bank, parliament, army or agency · **REPORTED** = a
+single wire, outlet or briefing · **CLAIM** = one side's claim, labelled
+as such on the page.
+
+## Big cards (1–3)
+
+1. **Bitcoin crashes below $46,000 — lowest since February 2024** — GLOBAL ·
+   MARKETS · CONFIRMED
+   Bitcoin fell to $42,000 on Binance late on Friday (23:05 UTC) — its
+   lowest since early February 2024 — before steadying near $44,700. The
+   Finnhub/Binance print at 00:52 UTC on Saturday was $44,704.78, down
+   about 15% on the day (open $53,027.99, low $42,000) and roughly
+   two-thirds below the ~$126,000 record of October 2025. The trigger was
+   the US government and tech-industry warning to move faster to
+   post-quantum encryption, which sent investors out of tokens seen as
+   exposed to AI advances that could crack current encryption; the US jobs
+   miss added to the selling. Realised losses on 3 December came to about
+   $4 billion in a single day, a record.
+   Sources: Finnhub/Binance data, 5 Dec 00:52 UTC; CryptoNews, 4 Dec
+   2026; TradingView/CryptoBriefing, 5 Dec 2026; Le Private Banker,
+   5 Dec 00:35 UTC; TokenPost, 5 Dec 00:17 UTC.
+   Note: the price was still moving at the build — the page carries the
+   00:52 UTC print and says so.
+
+2. **Ballistic missiles hit Kyiv homes on Friday night; 2 killed, 11 hurt**
+   — UKRAINE · WAR · CONFIRMED
+   Russian forces launched a ballistic-missile attack on Kyiv on Friday
+   evening (explosions from about 21:22 local time), hitting homes in the
+   Dniprovskyi district; two people were killed and at least 11 wounded,
+   officials said. Rescuers pulled a body from the rubble of a private
+   home amid fears children were trapped beneath it; drone debris earlier
+   in the day injured four in the central Shevchenkivskyi district, and a
+   further wave of drones followed the missiles. The week's toll in the
+   capital now stands at 20 killed — Tuesday 5, Wednesday 8, the Oasis
+   mall strike 5, Friday night 2 (Guardian + Klitschko figures, compiled).
+   Sources: Reuters, 4 Dec 2026 (published 21:30 UTC = 5 Dec in Asia);
+   Klitschko via NRK/Newsy Today, 5 Dec (Asia); Kyiv Independent, 4 Dec.
+   Note: the wounded count moved as reports came in — NRK put it at 10,
+   Reuters at "at least 11", Klitschko at 12. The card uses Reuters'
+   "at least 11". The mall strike's weekday is muddled in the wires
+   (Guardian: Friday; some outlets: Thursday) — the card assigns it no
+   weekday; the bars read TUE 5 / WED 8 / FRI 5 / FRI EVE 2.
+
+3. **Papua riots: 62 killed as unrest spreads across the island** — INDONESIA
+   · UNREST · REPORTED
+   At least 62 people have been killed and 69 injured in days of unrest
+   across Indonesia's Papua region, police said on Friday, with 11,111
+   people displaced — 39 of the dead in Wamena, the worst-hit town, where
+   8,722 fled their homes. The violence began on 1 December, when a
+   pro-independence student demonstration in Kendari, Sulawesi, turned
+   violent and an attack on a student dormitory killed one Papuan student;
+   a hoax that 18 students had been killed spread online, and riots broke
+   out across Jayapura, Wamena, Paniai, Nduga, Sorong, Merauke, Nabire and
+   Kaimana, with mobs burning government buildings, shops and homes and
+   attacking non-Papuan migrants. Police have deployed 1,900 extra
+   personnel; police and military chiefs visited Wamena on Thursday.
+   Sources: AP, 4 Dec 2026; The Guardian via Vocemundi, 4 Dec 2026; BBC
+   explainer, published 5 Dec 2026 (Asia).
+   Note: all casualty figures come from the police alone and have not
+   been independently verified. A later police update put the total dead
+   at 64 — 62 across Papua plus two in Southeast Sulawesi, where the
+   violence began; the page's 62 is the Papua toll, as AP headlined it.
+
+## Small cards (4–13)
+
+4. **Fort Hood firing squad goes ahead today** — US · COURTS · OFFICIAL
+   The US Supreme Court refused on Friday to stop the firing-squad
+   execution of former Army Maj. Nidal Hasan, set for 1pm CST (19:00 UTC)
+   today at Fort Hood, Texas — the US military's first execution since
+   1961, and its first by firing squad since the Second World War. Hasan
+   killed 13 people in the 2009 Fort Hood shooting and wounded 31. The
+   execution was first scheduled for Thursday 3 December, then moved to
+   Saturday to let victims' families travel; a Kansas judge's stay was
+   lifted by the 10th Circuit on Wednesday.
+   Sources: Reuters, 4 Dec 2026; AP via Military.com, 4 Dec 2026;
+   USA Today, 4 Dec 2026; BBC, 5 Dec 2026.
+
+5. **Ashes: Australia 378/6 — a 44-run lead at the Gabba** — SPORT ·
+   CRICKET · CONFIRMED
+   Australia took a 44-run first-innings lead on day two of the second
+   Ashes Test at the Gabba, closing on 378/6 in reply to England's 334.
+   Joe Root's unbeaten 138 — his maiden Test hundred on Australian soil,
+   his 40th overall — had carried England to 334 with Jofra Archer (38)
+   and Mitchell Starc taking 6/75; then Jake Weatherald (72, a maiden
+   fifty), Marnus Labuschagne (65), Steve Smith (61) and Alex Carey
+   (46 not out) punished five dropped catches and wayward bowling.
+   Sources: Reuters, 5 Dec 2026; AP, 5 Dec 2026; Sky Sports, 5 Dec 2026.
+   Note: day two was Friday 5 Dec in Brisbane. The match result
+   (Australia won by 8 wickets) is 7 Dec and is NOT used — the card uses
+   stumps day two only (378/6).
+
+6. **Mystery planes drop leaflets over Havana** — CUBA · POLITICS · REPORTED
+   Two small planes dropped leaflets over Havana on Friday calling for
+   free elections and free speech, in a move President Miguel Díaz-Canel
+   denounced as a "flagrant violation" of Cuba's airspace and an
+   anti-government provocation. Who flew the planes is not officially
+   known. The leaflets, titled "The Declaration of Independence of the
+   Cuban People", called for freedom of expression, religion, press and
+   assembly, free elections and independent courts.
+   Sources: AP, 4 Dec 2026 (17:45 UTC = 5 Dec in Asia); BBC, 5 Dec 2026.
+   Update: one outlet later named the pilot of a Canadian-registered
+   ultralight detained in Florida; the organisers remain unconfirmed,
+   so the card keeps AP's "not officially known".
+
+7. **Bolton jailed for six months over classified diaries** — US · COURTS ·
+   CONFIRMED
+   John Bolton, Donald Trump's former national security adviser turned
+   vocal critic, was sentenced on Friday to six months in federal prison
+   for illegally retaining classified information — diary entries covering
+   high-level briefings and meetings, shared with relatives — to prepare
+   his memoir.
+   Sources: Reuters, 5 Dec 2026 (Asia); BBC, 5 Dec 2026; AP news
+   summary, 4 Dec 2026.
+
+8. **Wall Street goes 23/5 from Sunday night** — US · MARKETS · CONFIRMED
+   Nasdaq and NYSE Arca start overnight trading on Sunday night, 9pm–4am
+   ET — US stocks will trade 23 hours a day, five days a week, with a
+   one-hour pause 8–9pm ET on weeknights. The NYSE itself is not
+   extending its hours; NYSE-listed stocks will trade overnight on Arca
+   and other exchanges. The SEC has approved the change; Cboe EDGX, MEMX
+   and 24X join in.
+   Sources: WSJ, 4 Dec 2026; Nasdaq via Morgan Lewis/Cooley, Dec 2026;
+   BBC, 5 Dec 2026.
+
+9. **Colombia arrests three over media bombings** — COLOMBIA · SECURITY ·
+   REPORTED
+   Colombian police detained three people in Cali early on Friday — two
+   adults and a 16-year-old — linked to a FARC dissident cell under Iván
+   Mordisco and to seven attacks, including the bombings of the RCN
+   headquarters in November and Caracol Radio on 2 December; nobody was
+   hurt in either bombing. Officers seized explosives, weapons and a
+   vehicle and say they thwarted six further planned attacks.
+   Sources: AFP via Al Jazeera, 5 Dec 2026 (Asia); police statement,
+   4 Dec 2026.
+
+10. **Eisenkot: emergency government to a vote if talks fail** — ISRAEL ·
+    POLITICS · REPORTED
+    Gadi Eisenkot, who holds the mandate to form Israel's next government,
+    promised on Friday to put a minority "national emergency government"
+    to a Knesset vote if talks with the ultra-Orthodox parties fail, after
+    meeting President Isaac Herzog. His bloc holds 48 of 120 seats and
+    needs 61; the deadline is Sunday 6 December, and he hopes to be sworn
+    in on Monday 7 December, the third anniversary of his son Gal's death
+    on duty in Gaza. Netanyahu, the caretaker prime minister, offered a
+    unity government instead and called a security meeting on Iran;
+    Eisenkot attended a top-level briefing on Iran.
+    Sources: AFP, 4 Dec 2026; The Times, 5 Dec 2026 (Asia); AP via
+    Religion News, 4 Dec 2026.
+    Note: the bloc won 48 seats in the October election; one summary puts
+    it at 47 after a revolt in Bennett's party. The card uses the
+    election figure, 48/120.
+
+11. **Chess Game 9 drawn; Sindarov still leads 5.5–3.5** — GENEVA · CHESS ·
+    CONFIRMED
+    Defending champion Gukesh Dommaraju's gamble — meeting 1.e4 with the
+    risky 1...g6, the Modern Defence — nearly backfired in Game 9 of the
+    world championship in Geneva: challenger Javokhir Sindarov emerged
+    clearly winning, then missed the win in time trouble before the
+    players agreed a draw on move 41 after four hours. Sindarov still
+    leads 5.5–3.5 with five games left and needs two points for the title;
+    today is a rest day, Game 10 is Sunday.
+    Sources: Chess.com, 4 Dec 2026; The Guardian, 4 Dec 2026; Indian
+    Economic Observer, 5 Dec 2026.
+
+12. **Rain returns to Gaza: 20,000 more tents flooded** — GAZA ·
+    HUMANITARIAN · REPORTED
+    Rain that resumed on Wednesday has flooded or damaged more than 20,000
+    additional tents in Gaza, according to preliminary local estimates —
+    on top of the 2,800-plus shelters the UN says were already damaged.
+    The UN estimates about 1.4 million Gazans, nearly two in three, live
+    in tents or temporary shelters; UNICEF warned the cold could endanger
+    children's lives, and Al Jazeera reported a newborn died of cold in a
+    tent. Formula One champion Lewis Hamilton urged an urgent
+    international flood-relief effort.
+    Sources: PRFC, published 4 Dec 22:28 UTC (= 5 Dec in Asia);
+    Al Jazeera, 4–5 Dec 2026.
+    Note: the 20,000 figure is a preliminary local estimate from one
+    small outlet, not independently verified — the chip is REPORTED and
+    the card says "local agencies estimate".
+
+13. **Oil slides as Hormuz mine claims fail to lift Brent** — GULF ·
+    MARKETS · CLAIM
+    Brent crude fell 2.6% on Friday to $90.51 a barrel and WTI to $82.24,
+    with Brent headed for a roughly $5 weekly loss, as rising US
+    inventories and recovering Gulf flows outweighed the shipping danger.
+    The IRGC Navy claimed on Friday that three more tankers struck mines
+    in the Strait of Hormuz since Thursday night — a CLAIM, no vessels
+    named, not independently verified — and Iran's armed forces chief
+    warned Tehran would strike Gulf energy infrastructure if its own
+    facilities were attacked. Flows through Hormuz alone stand at 53% of
+    pre-war levels (Kpler).
+    Sources: Breitbart, 4 Dec 2026; Morningstar/Dow Jones, 4 Dec 2026;
+    OilPrice.com, 4 Dec 2026.
+    Note: the close is reported $90.51–$91.39 across wires (intraday
+    recovery); the card uses Breitbart's $90.51 close. A tanker was
+    reported ablaze off Fujairah in the small hours of Saturday
+    (Geopolitiki live blog, 5 Dec) — see ALSO #21.
+
+## Also on Saturday (14–31)
+
+14. More than 100 dead as migrant boat capsizes off Mauritania — Ghanaian Times/AfricaPulse, 5 Dec
+15. Nearly 30 million Americans without health insurance in 2026 — CDC via Al Jazeera, 5 Dec
+16. Israeli army kills six in clash near southern Syria buffer zone — IDF/Al Jazeera, 5 Dec (Asia)
+17. Grenade attack wounds three Lebanese soldiers amid Hezbollah protests — Al Jazeera, 5 Dec
+18. Beirut protests intensify as Hezbollah weapons case is referred to court — Al Jazeera, 5 Dec
+19. Ukraine's Western allies vow tougher clampdown on Russia's "shadow fleet" after Paris meeting — Al Jazeera, 5 Dec
+20. UNRWA fired 70 Gaza workers over risk of Israeli attacks — Al Jazeera, 5 Dec
+21. Tanker ablaze off Fujairah as IRGC claims three more ships hit mines — Geopolitiki live, 5 Dec
+22. Lewis Hamilton urges urgent Gaza flood relief — Al Jazeera, 5 Dec (Asia)
+23. Iran hosts ECO summit, seeks collective cooperation — Al Jazeera, 5 Dec
+24. Sydney heatwave watch ends Saturday; high 28°C, UV extreme — BoM/weather.com, 5 Dec
+25. King Charles and tech leaders unveil principles on AI risks — reports, 5 Dec
+26. US troops in Japan face earlier bar curfew after Okinawa murder case — reports, 5 Dec
+27. Trump says TSMC will lift US investment to $365bn; TSMC puts it at $265bn — reports, 5 Dec
+28. Netherlands demands US drop curbs on ASML chip-tool exports — Bloomberg, 5 Dec
+29. Botswana-born cheetah gives birth to four cubs at Kuno; India's cheetah count hits 66 — reports, 5 Dec
+30. Gagan Narang takes over as Indian Olympic Association president — reports, 5 Dec
+31. Ben Stokes among 282 players in IPL 2027 auction pool — reports, 5 Dec
+
+## The day in numbers (panel)
+
+- **$44,705** — bitcoin, 00:52 UTC print · Finnhub/Binance
+- **20** — killed in Kyiv this week (5 + 8 + 5 + 2) · Guardian + Klitschko
+- **62** — killed in Papua unrest · Indonesian police
+- **20,000** — more tents flooded in Gaza · preliminary local estimates
+- **5.5–3.5** — Sindarov leads Gukesh after Game 9 · Chess.com
+- **$90.51** — Brent crude, Friday close · Breitbart
+
+## Timeline strip
+
+- **OVERNIGHT** — Bitcoin crashes through $46,000 in early Asian trading.
+- **MORNING** — Gaza's renewed rain floods 20,000 more tents, agencies report.
+- **MIDDAY** — Ashes: Australia take a 44-run lead at the Gabba, 378/6.
+- **AFTERNOON** — Chelsea v Liverpool open Premier League Saturday, 12:30 GMT; F1 qualifying at Yas Marina, 14:00 GMT.
+- **EVENING** — Fort Hood firing squad: Nidal Hasan's execution, 1pm Texas time.
+- **LATE** — Wall Street counts down to 23-hour trading, starting Sunday night.
+
+## Still to come — Saturday evening
+
+- Fort Hood execution, 1pm CST (19:00 UTC) — first US military execution in 65 years.
+- F1 Abu Dhabi GP qualifying, 14:00 UTC (18:00 local); race Sunday 13:00 GMT. Kimi Antonelli is already champion (427 pts, 10 wins, youngest ever at 20); the fight is for third — Russell 282, Hamilton 275, Norris 274.
+- Premier League, Matchday 14: Chelsea–Liverpool 12:30, Aston Villa–Crystal Palace, Bournemouth–Hull, Leeds–Ipswich, Man Utd–Coventry 15:00, Nottingham Forest–Brighton 17:30, Brentford–Man City 20:00 (GMT).
+- Wall Street's 23/5 trading starts Sunday 9pm ET.
+- Chess Game 10, Sunday 6 Dec, 15:00 CET; today is the rest day.
+- Eisenkot's deadline is Sunday 6 December; a swearing-in is aimed for Monday 7 December.
+
+## Checked and left out — not 5 December
+
+- **Abby Choi verdict and life sentences** — the Hong Kong jury's verdicts and the mandatory life terms were handed down on Friday 4 December (Dim Sum Daily, Reuters, 4 Dec). A 4 Dec story; excluded.
+- **Britain and France call the Burnham–Macron transcript "a new low"** — the joint Downing Street–Élysée statement was released on Friday afternoon, 4 December (CNN, The Times, 4 Dec). A 4 Dec story; excluded.
+- **Trump pardons Billie Holiday** — one of 63 pardons/commutations issued on 3 December; the BBC's 5 Dec piece reports a 3 Dec act. Excluded.
+- **Iran's president says Tehran is ready for dialogue with the US** — a Friday statement (4 Dec), carried in Saturday roundups. Excluded.
+- **Sumatra floods** — no verified 5 Dec BNPB update found; latest verified toll is 770 dead / 463 missing (Thu 3 Dec). Figures of 837 and 916 circulating online have garbled or conflicting metadata and were not used.
+- **Haiti, Carrefour operation** — the joint Haitian–Salvadoran retaking of the power plant, Coast Guard base and National Penitentiary was 2–3 Dec (AP/Reuters, 3 Dec). Not 5 Dec.
+- **Tijuana / California storm** — 3 dead, Long Beach's record 4.06 inches of rain: 1–2 Dec (AP/Reuters, 2–3 Dec). Not 5 Dec.
+- **Lukoil deal, "$3.5bn to the US"** — the officials' briefing was 3 Dec; the deal itself was announced 25 Nov. Not 5 Dec.
+- **WMO "strongest El Niño on record"** — published 3 Dec; already excluded for news04.
+- **Sarov nuclear-centre blast (5 killed)** — 3 Dec; already excluded for news04.
+- **Nepal flood toll (5,366)** — 3 Dec; already excluded for news04.
+- **Nvidia's Huang to face House Intelligence Committee, 10 Dec** — announced 4 Dec (Reuters); held over as a 4 Dec item, not used in the 31.
+- **Italy 24-hour general strike; US payrolls −6,000; India rate hike to 6.00%** — all 4 Dec, all already carried on the 4 Dec page.
+
+## Audit — 5 December 2026 (before build)
+
+- Bitcoin re-checked live before sealing: Finnhub/Binance $44,704.78 at
+  00:52:52 UTC; day open $53,027.99, low $42,000, change −15.7%.
+  CryptoNews: $42,000 low at 23:05 UTC 4 Dec, bounce to ~$45,250 by
+  23:24 UTC, down 14.6% in 24h, 66.7% below the $126,200 record.
+  The card and the band both carry the 00:52 UTC print, $44,705.
+- Kyiv wounded: NRK 10, Reuters "at least 11", Klitschko 12 — card uses
+  Reuters. Week toll 5+8+5+2 = 20 (Guardian + Klitschko).
+- Papua: police totals 62 / 69 / 11,111 / Wamena 39 (AP, Guardian,
+  BBC explainer 5 Dec). Later update: 64 total incl. 2 in Sulawesi —
+  recorded, not used; the page's 62 is the Papua toll.
+- Ashes: 378/6, lead 44, Root 138*, Starc 6/75 — Reuters, AP, Sky
+  Sports, 5 Dec. Day-two stumps only; the 7 Dec result is not used.
+- Fort Hood: SCOTUS refusal Friday; execution Saturday 1pm CST; first
+  military execution since 1961 (65 years); first firing squad since
+  WWII — Reuters, AP, USA Today, 4 Dec; BBC, 5 Dec.
+- Oil close: $90.51 (Breitbart) vs $90.66 / $91.39 (Morningstar) —
+  card uses Breitbart's close; the range is recorded here.
+- Gaza 20,000: preliminary local estimate (PRFC), single small outlet —
+  chip REPORTED, card says "local agencies estimate".
+- Pins: 13 pins in card order. Badge displacements (leader lines):
+  pin 8 New York rides east (Greenbelt is pin 7); pin 10 Jerusalem rides
+  south-east (Gaza is pin 12). Map badge radius 7; nearest badge
+  centres: Jerusalem badge–Gaza 14.2 px, New York badge–Greenbelt
+  16.3 px, Kyiv–Gaza 15.5 px — all clear of the 14 px diameter.
