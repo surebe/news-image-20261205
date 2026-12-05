@@ -62,14 +62,15 @@ TIMELINE = [
 BIG = [
     ("gambia", "1.15M VOTERS", "THE GAMBIA · ELECTION",
      "Gambia votes as Barrow seeks a third term",
-     "Polls are open 08:00–17:00 UTC for 1.15 million voters. Seven "
-     "candidates stand; the winner takes all in one round.",
-     "Is a third term still a free choice?", "IEC · Al Jazeera",
+     "1,146,474 voters choose among seven candidates, led by "
+     "President Barrow, UDP veteran Ousainou Darboe and Talib Bensouda.",
+     "Term-limit norms are on trial after Jammeh.",
+     "IEC · Al Jazeera",
      "TODAY"),
     ("ukraine-power", "ALL-DAY CUTS", "UKRAINE · ENERGY & WAR",
      "Ukraine cuts power all day after grid strikes",
-     "Round-the-clock cuts in most regions after grid strikes. Kherson "
-     "40,500 without heat; Zaporizhzhia NPP blacked out, its 28th.",
+     "Kherson 40,500 without heat; Zaporizhzhia NPP blacked out, "
+     "its 28th — Rosatom floats a 5 Dec truce to fix its 330 kV line.",
      "The grid decides how Ukrainians live.",
      "Ukrenergo · Reuters", "CONFIRMED"),
     ("fort-hood", "FIRST IN 65 YEARS", "UNITED STATES · JUSTICE",
@@ -84,8 +85,8 @@ BIG = [
 SMALL = [
     ("f16", "STRAIT OF HORMUZ · US-IRAN",
      "F-16 down off Iran; pilot rescued by drone boat",
-     "A US F-16 went down near the strait on Friday; a drone boat picked up the pilot.",
-     "PILOT SAVED", "WSJ · Reuters", "CLAIM"),
+     "A drone boat saved the pilot; the Pentagon suspects an Iranian SAM, unconfirmed.",
+     "PILOT SAVED", "WSJ · Reuters", "REPORTED"),
     ("kzn", "S. AFRICA · WEATHER",
      "Gales and hail batter KwaZulu-Natal coast",
      "Severe storms felled trees, ripped roofs and collapsed walls along the KZN coast.",
@@ -100,7 +101,7 @@ SMALL = [
      "2-YEAR LOW", "WSJ · TradingView", "CONFIRMED"),
     ("doha", "QATAR · DIPLOMACY",
      "Doha Forum opens under a US-Iran shadow",
-     "6,750 delegates from 126 nations gather for two days on 'Redefining Global Trust'.",
+     "Guterres and Banga join 6,750 delegates from 126 nations for two days of talks.",
      "6,750 DELEGATES", "QNA · Euronews", "TODAY"),
     ("spicejet", "INDIA · AVIATION",
      "SpiceJet grounds its flights for six days",
@@ -110,10 +111,10 @@ SMALL = [
      "Total fire bans grip Sydney in 40°C heat",
      "Dry north-westerlies and El Niño heat keep Greater Sydney under extreme fire alerts.",
      "40°C HEAT", "BoM · RFS", "OFFICIAL"),
-    ("mauritania", "MAURITANIA · MIGRANTS",
-     "100+ dead as migrant boat capsizes",
-     "A migrant boat bound for Europe capsized off Mauritania — the latest Atlantic tragedy.",
-     "100+ DEAD", "AFP · Ghanaian Times", "CONFIRMED"),
+    ("meloni", "ITALY · EUROPE",
+     "Meloni gives keynote at Rome Atreju rally",
+     "Italian PM keynotes at Circus Maximus, 18:00 CET; Le Pen and Abascal attend.",
+     "ROME · 18:00", "Atreju · Guardian", "TODAY"),
     ("bolivia", "BOLIVIA · UNREST",
      "Diesel-subsidy strike hits day six nationwide",
      "Unions keep highways blocked in Santa Cruz and Potosí after talks broke down.",
@@ -132,7 +133,7 @@ PINS = [
     (1, -16.6, 13.45), (2, 30.5, 50.4), (3, -97.78, 31.13),
     (4, 56.25, 26.57), (5, 31.02, -29.85), (6, 46.7, 24.6),
     (7, -122.4, 37.8), (8, 51.53, 25.29), (9, 72.88, 19.08),
-    (10, 151.21, -33.87), (11, -17.0, 19.0), (12, -63.2, -17.8),
+    (10, 151.21, -33.87), (11, 12.5, 41.9), (12, -63.2, -17.8),
     (13, -69.74, 9.04),
 ]
 
@@ -168,12 +169,12 @@ ALSO = [
     ("US eases Lukoil station rules abroad", "US Treasury · RSOE"),
     ("Putin and Modi sign deals on day two in Delhi", "Reuters"),
     ("Geneva title match rests; Sindarov leads Gukesh 5.5–3.5", "FIDE · Chess.com"),
-    ("Meloni gives keynote at Rome Atreju rally", "Atreju · Guardian"),
+    ("King Charles sets out AI principles at summit", "BBC · Reuters"),
     ("16 UEFA sides play 2027 World Cup deciders", "UEFA · FIFA"),
     ("Ukraine says it hit Stavropol chemical plant", "Ukraine Gen. Staff"),
     ("Colombia arrests three over media bombings", "AFP · Al Jazeera"),
     ("Eisenkot: emergency government to a vote", "AFP · The Times"),
-    ("Wall Street goes 23/5 from Sunday night", "WSJ · Nasdaq"),
+    ("Nasdaq slides 2.4% Friday as chip shares tumble", "AP · WSJ"),
     ("Hanukkah: second candle lit at sundown", "Calendar"),
     ("Iran hosts ECO summit in Tehran", "Al Jazeera"),
 ]
@@ -183,7 +184,8 @@ ALSO_LEGEND = ("CHIPS: CONFIRMED = 2+ WIRES · OFFICIAL = AN ACT · "
 
 FOOTER1 = ("NOT 5 DECEMBER, SO LEFT OUT: Cuba leaflets (4 Dec) · Holiday pardon (4 Dec) · "
            "Sarov blast (4 Dec) · Payrolls −6,000 (4 Dec) · Bolton jailed (4 Dec) · "
-           "Kyiv Fri strike (4 Dec) · Papua toll 62 (4 Dec) · Horn appeal (2 Dec)")
+           "Kyiv Fri strike (4 Dec) · Papua toll 62 (4 Dec) · Horn appeal (2 Dec) · "
+           "Mauritania boat toll 100+ (1 Dec)")
 FOOTER2 = ("DATE CHECK — every story first reported Sat 5 Dec 2026 · "
            "Pictures are editorial illustrations made for this page, not news photographs.")
 
@@ -868,8 +870,8 @@ def draw_big_data(page, slug, x, y, w):
                   "OPEN $53,028 · LOW $42,000 · LAST $44,705 · 00:52 UTC",
                   page.f["sans_b"](8), NAVY)
     elif slug == "gambia":
-        stats = [("1.15M", "REGISTERED VOTERS"), ("7", "CANDIDATES"),
-                 ("1", "ROUND")]
+        stats = [("1.15M", "VOTERS"), ("1,773", "STATIONS"),
+                 ("MARBLE", "BALLOTS")]
         pen = x
         for fig, lab in stats:
             page.text(pen, y + 1, fig, page.f["sans_b"](14), RED)
@@ -944,9 +946,9 @@ def draw_data(page, slug, x, y, w):
     elif slug == "sydney":
         page.text(x, y, "40°C", page.f["sans_b"](12), RED)
         page.text(x + 38, y + 3, "EXTREME FIRE ALERTS", fb8, INK)
-    elif slug == "mauritania":
-        page.text(x, y, "100+", page.f["sans_b"](12), RED)
-        page.text(x + 36, y + 3, "DEAD · ATLANTIC", fb8, INK)
+    elif slug == "meloni":
+        page.text(x, y + 1, "CIRCUS MAXIMUS", fb8, RED)
+        page.text(x + 82, y + 1, "· 18:00 CET", fb8, INK)
     elif slug == "venezuela":
         page.text(x, y + 1, "GUANARE", fb8, RED)
         page.text(x + 48, y + 1, "· FIRST RALLY BACK", fb8, INK)

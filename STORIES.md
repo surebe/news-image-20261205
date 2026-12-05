@@ -409,3 +409,25 @@ scene; pin 12 moved from Geneva to Santa Cruz, Bolivia. Counts
 unchanged: 29 stories, 13 pictured, 16 briefs. The new summary was
 caught once by the text-fit audit (3 lines) and shortened before
 rendering. Two renders byte-identical.
+
+### Breakthrough round — fact density + dating surgery (same day)
+
+Cross-reading the fresh top pages (bedul #4) exposed a real defect:
+the pictured Mauritania boat card was a 1 December story (Reuters
+1 Dec, IOM 2 Dec), not 5 December. It was removed from the pictured
+bench and moved to the DATE CHECK exclusions where it belongs.
+Meloni's Atreju keynote (pictured by the #1 page) took its slot,
+with a generated Rome rally scene; pin 11 moved to Rome. A second
+candidate story (Ukraine toll 11/77) was checked and REJECTED: the
+Kyiv Independent published it 4 Dec, so it is not a 5 Dec story
+either. Density upgrades, all wire-verified: Gambia summary now
+names Darboe and Bensouda with the exact 1,146,474 register and the
+strip reads 1,773 STATIONS · MARBLE BALLOTS; Ukraine summary adds
+the Rosatom 5 Dec truce for the 330 kV Ferosplavna line; F-16
+summary adds the Pentagon's Iranian-SAM suspicion (chip now
+REPORTED); Doha summary names Guterres and Banga; the ALSO list
+gains King Charles's AI principles and the Nasdaq -2.4% Friday
+slide (AP/WSJ verified), replacing the futures-hours brief.
+Two audit catches fixed before commit: both big summaries trimmed
+to two lines, and the Gambia WHY line shortened after a zoom showed
+it clipped at the card edge (the audit now measures label + text).
