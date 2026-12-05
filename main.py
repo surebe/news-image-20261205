@@ -50,10 +50,11 @@ MASTHEAD_R2 = "EVERY STORY SOURCED · ALL DATED"
 
 # (day-part, event) — the timeline strip under the numbers band.
 TIMELINE = [
-    ("OVERNIGHT", "F-16 down; pilot saved"),
+    ("OVERNIGHT", "F-16 pilot rescued"),
     ("03:00", "Bitcoin under $50,000"),
     ("08:00", "Gambia polls open"),
     ("12:30", "Chelsea host Liverpool"),
+    ("14:00", "F1 qualifying, Abu Dhabi"),
     ("17:00", "Gambia polls close"),
     ("19:00", "Fort Hood execution"),
 ]
@@ -166,10 +167,10 @@ ALSO = [
     ("Seven Ukrainian children return from Russia", "White House · RSOE"),
     ("Kyiv holds the line at Pokrovsk, Syrskii says", "Ukraine military"),
     ("UAE hosts Greece's PM in Abu Dhabi today", "Reuters diary"),
-    ("US eases Lukoil station rules abroad", "US Treasury · RSOE"),
+    ("Abu Dhabi qualifying sets F1 finale grid", "Formula 1 · Sky Sports"),
     ("Putin and Modi sign deals on day two in Delhi", "Reuters"),
     ("Geneva title match rests; Sindarov leads Gukesh 5.5–3.5", "FIDE · Chess.com"),
-    ("King Charles sets out AI principles at summit", "BBC · Reuters"),
+    ("Falcon 9 launches NROL-132 spy satellites", "SpaceX · NRO"),
     ("16 UEFA sides play 2027 World Cup deciders", "UEFA · FIFA"),
     ("Ukraine says it hit Stavropol chemical plant", "Ukraine Gen. Staff"),
     ("Colombia arrests three over media bombings", "AFP · Al Jazeera"),
@@ -182,10 +183,9 @@ ALSO = [
 ALSO_LEGEND = ("CHIPS: CONFIRMED = 2+ WIRES · OFFICIAL = AN ACT · "
                "REPORTED = 1 WIRE · CLAIM = A CLAIM · TODAY = SET FOR 5 DEC")
 
-FOOTER1 = ("NOT 5 DECEMBER, SO LEFT OUT: Cuba leaflets (4 Dec) · Holiday pardon (4 Dec) · "
-           "Sarov blast (4 Dec) · Payrolls −6,000 (4 Dec) · Bolton jailed (4 Dec) · "
-           "Kyiv Fri strike (4 Dec) · Papua toll 62 (4 Dec) · Horn appeal (2 Dec) · "
-           "Mauritania boat toll 100+ (1 Dec)")
+FOOTER1 = ("NOT 5 DECEMBER, SO LEFT OUT — 4 DEC: Cuba leaflets · Holiday pardon · "
+           "Sarov blast · Payrolls −6,000 · Bolton jailed · Kyiv Fri strike · "
+           "Papua toll 62 · 2 DEC: Horn appeal · 1 DEC: Mauritania boat toll 100+")
 FOOTER2 = ("DATE CHECK — every story first reported Sat 5 Dec 2026 · "
            "Pictures are editorial illustrations made for this page, not news photographs.")
 
@@ -1054,7 +1054,7 @@ def draw_map(page, x, y, w, h):
     # crowded for badges on their points: those badges ride clear with
     # short leader lines; every other badge sits on its true point.
     badge_at = {4: (62.0, 29.5), 6: (40.0, 22.0), 8: (51.5, 32.5),
-                9: (72.9, 12.5), 11: (-27.0, 20.5)}
+                9: (72.9, 12.5)}
     for num, lon, lat in PINS:
         cx, cy = px(lon), py(lat)
         bx, by_ = badge_at.get(num, (lon, lat))
@@ -1206,7 +1206,7 @@ def render_page():
                      outline=LINE, width=X(1))
     draw_map(page, map_x, map_y, map_w, map_h)
     page.text(M, map_y + map_h + 6,
-              "PINS 4 · 6 · 8 (GULF), 9 (MUMBAI) AND 11 (MAURITANIA, AT SEA): "
+              "PINS 4 · 6 · 8 (GULF) AND 9 (MUMBAI): "
               "BADGES RIDE CLEAR · LEADER LINES MARK TRUE POINTS",
               F["sans_b"](8.5), GREY)
     nx = M + map_w + 22

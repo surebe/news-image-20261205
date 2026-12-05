@@ -431,3 +431,50 @@ slide (AP/WSJ verified), replacing the futures-hours brief.
 Two audit catches fixed before commit: both big summaries trimmed
 to two lines, and the Gambia WHY line shortened after a zoom showed
 it clipped at the card edge (the audit now measures label + text).
+
+### Brief-fix round — 5 December 2026 (from the 17:00 analysis)
+
+The 17:00 full dating audit of the breakthrough page found exactly two
+minus briefs; both are now replaced, and the page re-audited end to end
+(audit script: ../audit_brief_fix.py — text-fit 143 OK / 0 FAIL).
+
+- Lukoil brief OUT (the OFAC item was a November license extension).
+  IN: "Abu Dhabi qualifying sets F1 finale grid" (Formula 1 · Sky
+  Sports) — qualifying ran Saturday 5 Dec, 14:00 UTC at Yas Marina,
+  the season finale. No pole result is printed: the only "Verstappen
+  pole, 1:22.207" report found matches the 2025 race's figures exactly,
+  so it was not trusted. A timeline point was added for it —
+  ("14:00", "F1 qualifying, Abu Dhabi") — the strip now has 7 points,
+  closing the gap to voryxis's 7.
+- King Charles AI brief OUT (launched Friday 4 Dec, Reuters 4 Dec
+  16:36Z; no Saturday wire). IN: "Falcon 9 launches NROL-132 spy
+  satellites" (SpaceX · NRO) — Falcon 9 / NROL-132 lifted Saturday
+  5 Dec, 19:48 UTC window from SLC-4E, Vandenberg SFB; the 16th batch
+  of the NRO reconnaissance constellation (SpaceX/Northrop Grumman),
+  booster B1088 to the droneship (Launch Library 2, VC Star, AZ Central).
+
+Defects found by the re-audit itself and fixed in the same round:
+- Adding the 7th timeline point shrank the slots and the OVERNIGHT
+  entry ("F-16 down; pilot saved") overran the 03:00 label by ~11 px
+  (visible overprint). Shortened to "F-16 pilot rescued" — all 7
+  entries now clear their neighbours.
+- The DATE CHECK footer line ran off the right edge of the page
+  ("…· Mauritania" cut mid-word at x=1024; the line measured 1,113 px
+  end-to-end). PRE-EXISTING in the breakthrough commit — earlier
+  text-fit audits never measured FOOTER1. Reworded with grouped dates
+  (4 DEC: … · 2 DEC: … · 1 DEC: …), every item and date preserved;
+  the line now ends at 933 px.
+- Pin 11's badge still rode at the old Mauritania displacement
+  (-27.0, 20.5) with a leader line to Rome, left over from the
+  breakthrough card swap. The badge now sits on Rome itself; nearest
+  badge pair on the map is 19.4 px (diameter 14).
+- Noted, not fixed (pre-existing layout quirk, identical before and
+  after this round): the map caption line under the map is painted
+  over by the ALSO panel (caption at y=886, panel from y=887), so it
+  is invisible in the render. The caption text was still corrected
+  (it named "11 (MAURITANIA, AT SEA)"); making it visible needs a
+  layout change, out of this round's scope.
+
+Counts unchanged: 29 stories · 13 pictured · 16 briefs · 7 timeline
+points. Render: sha256 e119ddb5…, 370,664 bytes, 1024×1024, two
+consecutive renders byte-identical. NOT submitted — awaiting Udin.
