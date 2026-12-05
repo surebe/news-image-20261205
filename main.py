@@ -45,7 +45,7 @@ PAPER_NAME = "THE WORLD IN ONE DAY"
 DAY_LINE = "Saturday 5 December 2026"
 TICKER = ("Gambia votes on Barrow's third term · Ukraine all-day power cuts · "
           "F-16 down off Iran · Fort Hood execution today · Bitcoin below $50,000")
-MASTHEAD_R1 = "29 STORIES · 13 IN PICTURES"
+MASTHEAD_R1 = "35 STORIES · 13 IN PICTURES"
 MASTHEAD_R2 = "EVERY STORY SOURCED · ALL DATED"
 
 # (day-part, event) — the timeline strip under the numbers band.
@@ -160,7 +160,7 @@ STILL_ITEMS = [
     "• Chess Game 10 — Sunday, Geneva",
 ]
 
-# (headline, source) — stories 14..31 in the also-on-Saturday list.
+# (headline, source) — stories 14..35 in the also-on-Saturday list.
 ALSO = [
     ("Rain returns to Gaza: 20,000 more tents flooded", "PRFC · Al Jazeera"),
     ("Ashes: Australia 378/6 — a 44-run lead at the Gabba", "Reuters · AP"),
@@ -178,6 +178,12 @@ ALSO = [
     ("Nasdaq slides 2.4% Friday as chip shares tumble", "AP · WSJ"),
     ("Hanukkah: second candle lit at sundown", "Calendar"),
     ("Iran hosts ECO summit in Tehran", "Al Jazeera"),
+    ("Tokyo Grand Slam opens two days of IJF judo", "IJF"),
+    ("NBA Cup quarterfinals: Celtics–Pistons, Grizzlies–Blazers", "NBA"),
+    ("Georgia–Texas meet in the final SEC title game", "NCAA"),
+    ("WBBL final: Sixers v Scorchers at North Sydney Oval", "Cricket Australia"),
+    ("Thailand marks National Day, honouring King Bhumibol", "Official"),
+    ("UN marks World Soil Day and Volunteer Day", "UN · FAO"),
 ]
 
 ALSO_LEGEND = ("CHIPS: CONFIRMED = 2+ WIRES · OFFICIAL = AN ACT · "
@@ -185,7 +191,8 @@ ALSO_LEGEND = ("CHIPS: CONFIRMED = 2+ WIRES · OFFICIAL = AN ACT · "
 
 FOOTER1 = ("NOT 5 DECEMBER, SO LEFT OUT — 4 DEC: Cuba leaflets · Holiday pardon · "
            "Sarov blast · Payrolls −6,000 · Bolton jailed · Kyiv Fri strike · "
-           "Papua toll 62 · 2 DEC: Horn appeal · 1 DEC: Mauritania boat toll 100+")
+           "Papua toll 62 · RBI 6.00% hike · 3 DEC: Nepal toll 3,915 · "
+           "2 DEC: Horn appeal · Epstein bill · 1 DEC: Mauritania toll 100+")
 FOOTER2 = ("DATE CHECK — every story first reported Sat 5 Dec 2026 · "
            "Pictures are editorial illustrations made for this page, not news photographs.")
 
@@ -1196,10 +1203,10 @@ def render_page():
         status_chip(page, x + sw - 6, y + 133, status, h=11)
 
     # ---- map band + still to come -------------------------------------------
-    my = 772
+    my = 766
     page.tracked(M, my, "THE DAY ON THE MAP — WHERE IT HAPPENED · PINS 1-13",
                  F["sans_b"](11), NAVY, tracking=1.4)
-    map_x, map_y, map_w, map_h = 14, 790, 660, 90
+    map_x, map_y, map_w, map_h = 14, 784, 660, 84
     page.rect(map_x - 4, map_y - 4, map_w + 8, map_h + 8, CARD)
     page.d.rectangle([X(map_x - 4), X(map_y - 4),
                       X(map_x + map_w + 4), X(map_y + map_h + 4)],
@@ -1207,35 +1214,35 @@ def render_page():
     draw_map(page, map_x, map_y, map_w, map_h)
     nx = M + map_w + 22
     sty = my + 18
-    page.rect(nx, sty, PAGE - M - nx, 90, CARD)
-    page.d.rectangle([X(nx), X(sty), X(PAGE - M), X(sty + 90)],
+    page.rect(nx, sty, PAGE - M - nx, 84, CARD)
+    page.d.rectangle([X(nx), X(sty), X(PAGE - M), X(sty + 84)],
                      outline=LINE, width=X(1))
     page.text(nx + 6, sty + 5, STILL_TITLE, F["sans_b"](8.5), RED)
     iy2 = sty + 21
     for item in STILL_ITEMS:
         page.text(nx + 6, iy2, item, F["sans"](8.5), INK)
-        iy2 += 17
+        iy2 += 16
 
     # ---- also on Saturday (light panel) -------------------------------------------
-    ay = 894
+    ay = 880
     cols, cgap = 3, 16
     colw = (CW - (cols - 1) * cgap) / cols
     per_col = (len(ALSO) + cols - 1) // cols
     iy = ay + 19
-    panel_bottom = iy + per_col * 13.5 + 2
+    panel_bottom = iy + per_col * 11.8 + 2
     page.rect(M - 4, ay - 7, CW + 8, panel_bottom - (ay - 7), CARD)
     page.d.rectangle([X(M - 4), X(ay - 7), X(M - 4 + CW + 8),
                       X(panel_bottom)], outline=LINE, width=X(1))
-    page.tracked(M, ay, "ALSO ON SATURDAY — 16 MORE STORIES", F["sans_b"](11),
+    page.tracked(M, ay, "ALSO ON SATURDAY — 22 MORE STORIES", F["sans_b"](11),
                  INK, tracking=1.6)
     page.tracked(0, ay + 2, ALSO_LEGEND, F["sans"](7.5), GREY,
                  tracking=0.3, right_at=PAGE - M)
     page.line(M, ay + 15, CW, LINE, 1)
-    nf2, bf, sf2 = F["sans_b"](10), F["sans_b"](10), F["sans"](9)
+    nf2, bf, sf2 = F["sans_b"](9.5), F["sans_b"](9.5), F["sans"](8.5)
     for pos, (head, src_) in enumerate(ALSO):
         c, r = divmod(pos, per_col)
         x = M + c * (colw + cgap)
-        yy = iy + r * 13.5
+        yy = iy + r * 11.8
         num = f"{pos + 14}"
         page.text(x, yy, num, nf2, RED)
         hx = x + page.twidth(num, nf2) + 5
@@ -1247,14 +1254,14 @@ def render_page():
         sx = hx + page.twidth(head, bf)
         if sx + page.twidth(src_txt, sf2) <= x + colw:
             page.text(sx, yy + 0.7, src_txt, sf2, GREY)
-    also_bottom = iy + per_col * 13.5
+    also_bottom = iy + per_col * 11.8
 
     # ---- footer ------------------------------------------------------------------
     page.d.rectangle([X(M - 4), X(also_bottom + 1), X(M - 4 + CW + 8),
                       X(also_bottom + 14)], outline=RED, width=X(1.2))
-    page.text(M + 2, also_bottom + 4, "DATE CHECK — ", F["sans_b"](8.5), RED)
-    fx = M + 2 + page.twidth("DATE CHECK — ", F["sans_b"](8.5))
-    page.text(fx, also_bottom + 4, FOOTER1, F["sans_b"](8.5), INK)
+    page.text(M + 2, also_bottom + 4, "DATE CHECK — ", F["sans_b"](7.5), RED)
+    fx = M + 2 + page.twidth("DATE CHECK — ", F["sans_b"](7.5))
+    page.text(fx, also_bottom + 4, FOOTER1, F["sans_b"](7.5), INK)
     page.text_center(PAGE / 2, also_bottom + 17, FOOTER2, F["sans"](8), GREY)
 
     img = page.img.resize((PAGE, PAGE), Image.LANCZOS)

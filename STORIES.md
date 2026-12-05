@@ -478,3 +478,32 @@ Defects found by the re-audit itself and fixed in the same round:
 Counts unchanged: 29 stories · 13 pictured · 16 briefs · 7 timeline
 points. Render: sha256 e119ddb5…, 370,664 bytes, 1024×1024, two
 consecutive renders byte-identical. NOT submitted — awaiting Udin.
+
+## Breadth rebuild (5 Dec evening, on Udin's order)
+
+Chasing the leaders' breadth (rifky-ardi 31 stories, voryxis 27,
+erlansyahm99's news04 page 42) without touching the pictured row,
+the scenes, the band or the timeline:
+
+- Six new briefs, every one verified Saturday-dated before inclusion:
+  #30 Tokyo Grand Slam judo (IJF: 5–6 Dec, day one Saturday),
+  #31 NBA Cup quarterfinals (Celtics at Pistons, Grizzlies at Trail
+  Blazers, Sat 5 Dec — SI/NBC), #32 Georgia–Texas in the final SEC
+  title game (Sat 5 Dec, Atlanta), #33 WBBL final (Sixers v
+  Scorchers, North Sydney Oval, Sat 5 Dec), #34 Thailand National
+  Day (5 Dec, annual), #35 World Soil Day + International Volunteer
+  Day (both UN observances, 5 Dec).
+- Three new DATE CHECK exclusions, each verified NOT 5 December:
+  RBI 6.00% hike (4 Dec), Nepal toll 3,915 declared (3 Dec),
+  Epstein bill passed (2 Dec). Exclusions now 12.
+- Layout: map band 90→84 px and the ALSO panel moved up 14 px so
+  22 briefs fit at 11.8 px pitch / 9.5 px type; the DATE CHECK line
+  drops to 7.5 px and fits its red box (ends ≈968 px, box edge 1014).
+- Audits: text-fit 155 OK / 0 FAIL (audit_brief_fix.py, dating table
+  extended to 53 lines, 0 MINUS); pin geometry unchanged in
+  classification vs the standing entry (same 4 coastal points read
+  OFF-LAND by the rectangle model before and after — no regression);
+  render deterministic, sha256 22925592…, 380,861 bytes.
+
+Counts now: 35 stories · 13 pictured · 22 briefs · 7 timeline
+points · 12 exclusions. NOT submitted — awaiting Udin's word.
