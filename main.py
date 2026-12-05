@@ -112,11 +112,11 @@ SMALL = [
      "40°C HEAT", "BoM · RFS", "OFFICIAL"),
     ("mauritania", "MAURITANIA · MIGRANTS",
      "100+ dead as migrant boat capsizes",
-     "A boat carrying migrants to Europe capsized off Mauritania — the latest Atlantic tragedy.",
+     "A migrant boat bound for Europe capsized off Mauritania — the latest Atlantic tragedy.",
      "100+ DEAD", "AFP · Ghanaian Times", "CONFIRMED"),
     ("chess", "GENEVA · CHESS",
      "Chess takes a rest day in Geneva",
-     "Sindarov leads Gukesh 5.5–3.5 after Friday's 41-move Game 9 draw. Game 10 is Sunday.",
+     "Sindarov leads Gukesh 5.5–3.5 after Friday's Game 9 draw; Game 10 is Sunday.",
      "5.5–3.5", "FIDE · Chess.com", "TODAY"),
     ("venezuela", "VENEZUELA · POLITICS",
      "González & Machado rally at Guanare",
@@ -645,11 +645,13 @@ def paint_scene(page, slug, x, y, w, h):
         page.rect(x, y, w, h, (238, 232, 216))
         for i in range(3):                                     # columns
             cx_ = x + w * (0.22 + i * 0.28)
-            page.rect(cx_ - 7, y + h * 0.30, 14, h * 0.52, (226, 220, 204))
-            page.rect(cx_ - 10, y + h * 0.26, 20, 5, (226, 220, 204))
-            page.rect(cx_ - 10, y + h * 0.82, 20, 5, (226, 220, 204))
+            page.rect(cx_ - 7, y + h * 0.30, 14, h * 0.52, (196, 186, 162))
+            page.rect(cx_ - 10, y + h * 0.26, 20, 5, (196, 186, 162))
+            page.rect(cx_ - 10, y + h * 0.82, 20, 5, (196, 186, 162))
         page.rect(x + w * 0.10, y + h * 0.16, w * 0.80, h * 0.10,
-                  (226, 220, 204))                             # pediment
+                  (186, 174, 148))                             # pediment
+        page.rect(x + w * 0.10, y + h * 0.82, w * 0.80, h * 0.05,
+                  (186, 174, 148))                             # steps
         _ellipse(page, cx, y + h * 0.52, h * 0.21, h * 0.21,
                  (253, 251, 245))                              # clock face
         d.ellipse([X(cx - h * 0.21), X(y + h * 0.31), X(cx + h * 0.21),

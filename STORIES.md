@@ -353,3 +353,15 @@ Changes made:
   clear with leader lines, disclosed on the page) and the ALSO list
   rebuilt to match the new selection; every band figure ties to its
   card. Two renders byte-identical.
+
+### Re-check fixes (same day, before any resubmit)
+
+A full re-check of the overhaul render — machine text-fit audit using
+the generator's own wrap measurement, plus per-card zooms — found
+three defects, all fixed:
+- Mauritania and chess summaries needed 3 lines where cards hold 2 and
+  were silently cut mid-sentence; both shortened to fit whole.
+- The Fort Hood courthouse scene was too low-contrast to read at card
+  size; columns and pediment darkened.
+Re-rendered twice byte-identical after the fixes; text-fit audit now
+reports no truncation or overflow anywhere on the page.
