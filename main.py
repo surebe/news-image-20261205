@@ -62,14 +62,14 @@ TIMELINE = [
 BIG = [
     ("gambia", "1.15M VOTERS", "THE GAMBIA · ELECTION",
      "Gambia votes as Barrow seeks a third term",
-     "Polls are open 08:00–17:00 GMT for 1.15 million voters. Seven "
+     "Polls are open 08:00–17:00 UTC for 1.15 million voters. Seven "
      "candidates stand; the winner takes all in one round.",
      "Is a third term still a free choice?", "IEC · Al Jazeera",
      "TODAY"),
     ("ukraine-power", "ALL-DAY CUTS", "UKRAINE · ENERGY & WAR",
      "Ukraine cuts power all day after grid strikes",
-     "Round-the-clock cuts in most regions after grid strikes. In "
-     "Kherson 40,500 are without heat; in Odesa, 79,000.",
+     "Round-the-clock cuts in most regions after grid strikes. Kherson "
+     "40,500 without heat; Zaporizhzhia NPP blacked out, its 28th.",
      "The grid decides how Ukrainians live.",
      "Ukrenergo · Reuters", "CONFIRMED"),
     ("fort-hood", "FIRST IN 65 YEARS", "UNITED STATES · JUSTICE",
@@ -153,8 +153,8 @@ NUMREF = [1, 2, 3, 8, 7, 10]
 STILL_TITLE = "STILL TO COME — SATURDAY"
 STILL_ITEMS = [
     "• Fort Hood execution, 1pm CST (19:00 UTC)",
-    "• Gambia polls close, 17:00 GMT",
-    "• Chelsea–Liverpool, 12:30 GMT",
+    "• Gambia polls close, 17:00 UTC",
+    "• Chelsea–Liverpool, 12:30 UTC",
     "• Chess Game 10 — Sunday, Geneva",
 ]
 

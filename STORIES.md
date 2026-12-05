@@ -387,3 +387,15 @@ the F-16 scene brightened; the exclusions moved into a red-boxed
 DATE CHECK footer headline. A self-check caught KZN listed in both
 the pictured row and ALSO; the brief was removed, so the counts stay
 29 stories / 13 pictured / 16 briefs. Two renders byte-identical.
+
+### Full re-check round (same day, on request)
+
+Every region re-audited (masthead, band, timeline, all 13 cards,
+map, ALSO, footer) plus machine text-fit and an analytic + pixel
+pin audit. Two findings, both fixed: the Zaporizhzhia blackout was
+named only in the numbers band, so it now also sits in the Ukraine
+card summary; and GMT/UTC wording was mixed (GMT count now zero —
+all UTC). Pins: all 13 on their true points; only 4/6/8/9/11 ride
+clear by 4.6–18.4 px with leader lines; no badge overlaps; coastal
+pins (1/5/7/9/10) straddle the raster shoreline at their true
+points, as on the leaders' maps. Two renders byte-identical.
