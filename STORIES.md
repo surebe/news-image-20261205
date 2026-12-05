@@ -365,3 +365,13 @@ three defects, all fixed:
   size; columns and pediment darkened.
 Re-rendered twice byte-identical after the fixes; text-fit audit now
 reports no truncation or overflow anywhere on the page.
+
+### Scene upgrade (same day, before resubmit)
+
+All thirteen pictured scenes were redrawn as rich flat editorial
+illustrations in one palette (navy / cream / red / ochre), generated
+as four banded sheets and cropped into scenes/ by crop_scenes.py;
+paint_scene() pastes the illustration when one exists and falls back
+to the original code-drawn scene otherwise. The diagram versions
+remain in the code as the fallback. Text-fit audit re-run clean;
+two renders byte-identical.

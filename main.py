@@ -323,6 +323,13 @@ def _burst(page, cx, cy, r, fill):
 def paint_scene(page, slug, x, y, w, h):
     d = page.d
     cx, cy = x + w / 2, y + h / 2
+    art = HERE / "scenes" / f"{slug}.jpg"
+    if art.exists():
+        from PIL import Image
+        im = Image.open(art).convert("RGB")
+        im = im.resize((X(w), X(h)), Image.LANCZOS)
+        page.img.paste(im, (X(x), X(y)))
+        return
     if slug == "bitcoin":
         page.rect(x, y, w, h, (26, 32, 52))
         pts = [(x + w * (0.06 + i * 0.22), y + h * (0.24 + i * 0.17))
