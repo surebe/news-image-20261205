@@ -69,7 +69,7 @@ BIG = [
     ("ukraine-power", "ALL-DAY CUTS", "UKRAINE · ENERGY & WAR",
      "Ukraine cuts power all day after grid strikes",
      "Round-the-clock cuts in most regions after grid strikes. In "
-     "Kherson 40,500 homes are without heat; in Odesa, 79,000.",
+     "Kherson 40,500 are without heat; in Odesa, 79,000.",
      "The grid decides how Ukrainians live.",
      "Ukrenergo · Reuters", "CONFIRMED"),
     ("fort-hood", "FIRST IN 65 YEARS", "UNITED STATES · JUSTICE",
