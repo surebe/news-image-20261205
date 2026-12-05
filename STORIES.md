@@ -399,3 +399,13 @@ all UTC). Pins: all 13 on their true points; only 4/6/8/9/11 ride
 clear by 4.6–18.4 px with leader lines; no badge overlaps; coastal
 pins (1/5/7/9/10) straddle the raster shoreline at their true
 points, as on the leaders' maps. Two renders byte-identical.
+
+### Chess-to-Bolivia swap (same day, on request)
+
+The one soft pictured card (chess rest day) was demoted to the ALSO
+briefs and Bolivia's diesel-subsidy strike (day six, highway
+blockades) promoted to pictured card 12 with a generated blockade
+scene; pin 12 moved from Geneva to Santa Cruz, Bolivia. Counts
+unchanged: 29 stories, 13 pictured, 16 briefs. The new summary was
+caught once by the text-fit audit (3 lines) and shortened before
+rendering. Two renders byte-identical.

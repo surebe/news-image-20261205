@@ -114,10 +114,10 @@ SMALL = [
      "100+ dead as migrant boat capsizes",
      "A migrant boat bound for Europe capsized off Mauritania — the latest Atlantic tragedy.",
      "100+ DEAD", "AFP · Ghanaian Times", "CONFIRMED"),
-    ("chess", "GENEVA · CHESS",
-     "Chess takes a rest day in Geneva",
-     "Sindarov leads Gukesh 5.5–3.5 after Friday's Game 9 draw; Game 10 is Sunday.",
-     "5.5–3.5", "FIDE · Chess.com", "TODAY"),
+    ("bolivia", "BOLIVIA · UNREST",
+     "Diesel-subsidy strike hits day six nationwide",
+     "Unions keep highways blocked in Santa Cruz and Potosí after talks broke down.",
+     "DAY 6 STRIKE", "Infobae · ANF", "CONFIRMED"),
     ("venezuela", "VENEZUELA · POLITICS",
      "González & Machado rally at Guanare",
      "Back from exile in Spain, González joins Machado at Guanare's patron-saint rally.",
@@ -132,7 +132,7 @@ PINS = [
     (1, -16.6, 13.45), (2, 30.5, 50.4), (3, -97.78, 31.13),
     (4, 56.25, 26.57), (5, 31.02, -29.85), (6, 46.7, 24.6),
     (7, -122.4, 37.8), (8, 51.53, 25.29), (9, 72.88, 19.08),
-    (10, 151.21, -33.87), (11, -17.0, 19.0), (12, 6.14, 46.20),
+    (10, 151.21, -33.87), (11, -17.0, 19.0), (12, -63.2, -17.8),
     (13, -69.74, 9.04),
 ]
 
@@ -167,7 +167,7 @@ ALSO = [
     ("UAE hosts Greece's PM in Abu Dhabi today", "Reuters diary"),
     ("US eases Lukoil station rules abroad", "US Treasury · RSOE"),
     ("Putin and Modi sign deals on day two in Delhi", "Reuters"),
-    ("Bolivia diesel-subsidy strike hits day six", "Infobae · ANF"),
+    ("Geneva title match rests; Sindarov leads Gukesh 5.5–3.5", "FIDE · Chess.com"),
     ("Meloni gives keynote at Rome Atreju rally", "Atreju · Guardian"),
     ("16 UEFA sides play 2027 World Cup deciders", "UEFA · FIFA"),
     ("Ukraine says it hit Stavropol chemical plant", "Ukraine Gen. Staff"),
@@ -979,13 +979,10 @@ def draw_data(page, slug, x, y, w):
         _bar(page, x, y + 2, 60, 5, 48 / 120, NAVY)
         page.text(x + 66, y + 1, "48 / 120 SEATS", page.f["sans_b"](7.5),
                   INK)
-    elif slug == "chess":
-        for r in range(2):
-            for c in range(2):
-                page.rect(x + c * 7, y + r * 7, 7, 7,
-                          NAVY if (r + c) % 2 == 0 else BARBG)
-        page.text(x + 20, y + 1, "5.5–3.5", page.f["sans_b"](9), RED)
-        page.text(x + 66, y + 2, "GAME 10 SUN", fb8, INK)
+    elif slug == "bolivia":
+        page.text(x, y + 1, "HIGHWAYS", fb8, RED)
+        page.text(x + 52, y + 1, "· BLOCKED", fb8, INK)
+        page.text(x + 108, y + 1, "· TALKS DOWN", fb8, INK)
     elif slug == "gaza":
         page.text(x, y, "20,000", page.f["sans_b"](12), RED)
         page.text(x + 45, y + 3, "MORE TENTS", fb8, INK)
