@@ -519,3 +519,57 @@ the scenes, the band or the timeline:
 
 Counts now: 35 stories · 13 pictured · 22 briefs · 7 timeline
 points · 12 exclusions. NOT submitted — awaiting Udin's word.
+
+## Final-jury rework (6 Dec, on Udin's order)
+
+The news04 final proved the dev board and the final heat price
+different things: the final is re-judged from zero in a Swiss +
+Bradley-Terry playoff where selection weight and 300px readability
+separate pages, not story count (the news04 winner ran 37 stories /
+13 pictured from dev rank 447; dev #1 fell to final #1,535). This
+page was rebuilt to the final jury's rules — full teardown and the
+operational rules are in ../analysis/JURI-FINAL-1206.md; the audit
+is ../audit_final.py.
+
+Selection (the day's weight order, mirroring the news05 dev leader's
+pictured set, which the field had already priced):
+- BIG 1 Ukraine: Russian strikes kill at least 12 (Reuters, Kyiv,
+  5 Dec: 123 long-range drones, 25 cruise missiles all shot down,
+  ballistic missiles hit Kyiv and the Kaniv dam; grid cuts all day).
+  The standing page carried this as a power-cut story only — the
+  day's heaviest story was missing.
+- BIG 2 Fort Hood: firing squad executes Nidal Hasan (AP/WSJ: dead
+  13:17 CST = 19:17 UTC; 14-soldier squad, 4 live / 9 blanks /
+  1 officer; no last words; first US military execution since 1961,
+  first by firing squad since 1945; he killed 13 in 2009).
+- BIG 3 Reko Diq siege ends (unchanged from the fix round).
+- Pictured bench: Gambia vote, Gaza tents flooded (Al Jazeera
+  5 Dec: 12 camps flooded; WHO 570 meningitis cases since mid-Oct,
+  4x last year; 1.4M in tents), Riyadh intercept, Doha Forum,
+  Machado convoy stoned en route to Guanare (Reuters 5 Dec, no
+  injuries — replaces the rally angle), IRGC five-tanker claim
+  (labelled CLAIM), Hadjar maiden pole 1:23.956 (F1.com/FIA),
+  Chelsea 3-0 Liverpool (Caicedo 17', Barcola red 60', Emegha 82',
+  Estevao 87'), Sydney 40C, SpiceJet halt.
+- The F-16 card is GONE from the page: the crash was 4 December's
+  lead story; it now leads the DATE CHECK exclusions instead.
+- Demoted to briefs, no story lost: KZN gales, Bitcoin, Meloni,
+  Bolivia. One new verified brief: Uganda — 10 killed in a bus-taxi
+  head-on at Nalutuntu, Kassanda, Sat 5 Dec ~09:50 (police via
+  Pearl Times / Uganda Evening Post). Dropped: the two calendar
+  observances (Thailand National Day, UN Soil/Volunteer Day).
+- Result framing everywhere: the timeline now reads results
+  (Ukraine strikes kill 12 / Chelsea 3-0 Liverpool / Hadjar on pole
+  / 19:17 Hasan executed); Still-to-Come is Sunday-only; the
+  numbers band leads with the tolls (12, 8, 1961, 123, 5, 7) keyed
+  to cards 1, 3, 2, 1, 9, 4.
+- Craft for 300px: new flat code scenes for F1 (night GP car) and
+  Chelsea (3-0 scoreboard); big headlines serif 23; band figures
+  23; ALSO briefs at 10px type. One defect found in zoom and fixed:
+  the Chelsea data strip ran under its CONFIRMED chip.
+
+Counts: 36 stories · 13 pictured · 23 briefs · 6 timeline points ·
+13 exclusions. Audits: text-fit 172 OK / 0 FAIL; dating 47 lines,
+0 MINUS; nearest map badges 17.2px apart (diameter 14); render
+deterministic, sha256 64fc4fcd..., 368,176 bytes. NOT submitted —
+awaiting Udin's word.

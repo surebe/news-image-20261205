@@ -43,37 +43,35 @@ MAX_BYTES = 1_048_576
 
 PAPER_NAME = "THE WORLD IN ONE DAY"
 DAY_LINE = "Saturday 5 December 2026"
-TICKER = ("Gambia votes on Barrow's third term · Ukraine all-day power cuts · "
-          "F-16 down off Iran · Fort Hood execution today · Bitcoin below $50,000")
+TICKER = ("Russian strikes kill 12 in Ukraine · US executes Fort Hood gunman · "
+          "Reko Diq mine siege ends · Gambia votes on Barrow's third term")
 MASTHEAD_R1 = "36 STORIES · 13 IN PICTURES"
 MASTHEAD_R2 = "EVERY STORY SOURCED · ALL DATED"
 
 # (day-part, event) — the timeline strip under the numbers band.
 TIMELINE = [
-    ("OVERNIGHT", "F-16 pilot rescued"),
-    ("03:00", "Bitcoin under $50,000"),
+    ("OVERNIGHT", "Ukraine strikes kill 12"),
     ("08:00", "Gambia polls open"),
-    ("12:30", "Chelsea host Liverpool"),
-    ("14:00", "F1 qualifying, Abu Dhabi"),
+    ("12:30", "Chelsea 3–0 Liverpool"),
+    ("14:00", "Hadjar on pole"),
     ("17:00", "Gambia polls close"),
-    ("19:00", "Fort Hood execution"),
+    ("19:17", "Hasan executed"),
 ]
 
 # (slug, chip, tag, headline, summary, why, source, status) — the big cards.
 BIG = [
-    ("gambia", "1.15M VOTERS", "THE GAMBIA · ELECTION",
-     "Gambia votes as Barrow seeks a third term",
-     "1,146,474 voters choose among seven candidates, led by "
-     "President Barrow, UDP veteran Ousainou Darboe and Talib Bensouda.",
-     "Term-limit norms are on trial after Jammeh.",
-     "IEC · Al Jazeera",
-     "TODAY"),
-    ("ukraine-power", "ALL-DAY CUTS", "UKRAINE · ENERGY & WAR",
-     "Ukraine cuts power all day after grid strikes",
-     "Kherson 40,500 without heat; Zaporizhzhia NPP blacked out, "
-     "its 28th — Rosatom floats a 5 Dec truce to fix its 330 kV line.",
-     "The grid decides how Ukrainians live.",
-     "Ukrenergo · Reuters", "CONFIRMED"),
+    ("ukraine-power", "12 KILLED", "UKRAINE · WAR",
+     "Russian strikes kill at least 12; power cut all day",
+     "123 drones and 25 cruise missiles overnight; ballistic missiles "
+     "hit Kyiv and the Kaniv dam — grid cuts run all day.",
+     "The Kaniv dam is a power plant and a lifeline road.",
+     "Reuters · Al Jazeera", "CONFIRMED"),
+    ("fort-hood", "1ST SINCE 1961", "UNITED STATES · JUSTICE",
+     "Firing squad executes Fort Hood gunman",
+     "Ex-Army major Nidal Hasan, who killed 13 at Fort Hood in 2009, "
+     "was shot by a 14-soldier squad; he gave no last words.",
+     "First US military execution since 1961.",
+     "AP · WSJ", "OFFICIAL"),
     ("reko-diq", "8 HOSTAGES DEAD", "PAKISTAN · SECURITY",
      "Reko Diq mine siege ends with 8 hostages dead",
      "Troops end the Baloch militants' raid on the Barrick-run "
@@ -84,91 +82,93 @@ BIG = [
 
 # (slug, tag, headline, summary, banner, source, status) — the small cards.
 SMALL = [
-    ("f16", "STRAIT OF HORMUZ · US-IRAN",
-     "F-16 down off Iran; pilot rescued by drone boat",
-     "A drone boat saved the pilot; the Pentagon suspects an Iranian SAM, unconfirmed.",
-     "PILOT SAVED", "WSJ · Reuters", "REPORTED"),
-    ("kzn", "S. AFRICA · WEATHER",
-     "Gales and hail batter KwaZulu-Natal coast",
-     "Severe storms felled trees, ripped roofs and collapsed walls along the KZN coast.",
-     "SEVERE STORMS", "SAWS · SABC · Citizen", "CONFIRMED"),
+    ("gambia", "THE GAMBIA · ELECTION",
+     "Gambia votes as Barrow seeks third term",
+     "1,146,474 voters pick among seven candidates, Barrow among them.",
+     "MARBLE VOTE", "IEC · Al Jazeera", "TODAY"),
+    ("gaza", "GAZA · HUMANITARIAN",
+     "Winter storms flood Gaza tent camps",
+     "12 camps flooded; 1.4 million live in tents; WHO warns of meningitis.",
+     "TENTS FLOODED", "WHO · Al Jazeera", "REPORTED"),
     ("riyadh", "SAUDI ARABIA · MISSILE DEFENCE",
      "Saudis destroy Houthi missile aimed at Riyadh",
      "The coalition said early Saturday it shot down a Houthi ballistic missile on Riyadh.",
      "INTERCEPTED", "Reuters · AP", "CONFIRMED"),
-    ("bitcoin", "MARKETS · CRYPTO",
-     "Bitcoin slides below $50,000",
-     "The coin fell under $50,000 early Saturday — its lowest in two years; $1bn liquidated.",
-     "2-YEAR LOW", "WSJ · TradingView", "CONFIRMED"),
     ("doha", "QATAR · DIPLOMACY",
      "Doha Forum opens under a US-Iran shadow",
      "Guterres and Banga join 6,750 delegates from 126 nations for two days of talks.",
      "6,750 DELEGATES", "QNA · Euronews", "TODAY"),
-    ("spicejet", "INDIA · AVIATION",
-     "SpiceJet grounds its flights for six days",
-     "The airline suspends scheduled flights from today to 10 December; charters still run.",
-     "6-DAY HALT", "Indian Express · India Today", "TODAY"),
+    ("venezuela", "VENEZUELA · POLITICS",
+     "Stones thrown at Machado's convoy",
+     "Stones and bottles hit the convoy bound for Guanare; no one was hurt.",
+     "LEADER UNHURT", "Reuters · AFP", "CONFIRMED"),
+    ("oil", "IRAN · GULF",
+     "Iran says five tankers hit mines in the Gulf",
+     "IRGC claims blasts hit five ships in illicit fuel trades; unconfirmed.",
+     "IRAN CLAIM", "IRGC · AP", "CLAIM"),
+    ("f1", "UAE · FORMULA 1",
+     "Hadjar takes first F1 pole in Abu Dhabi",
+     "Hadjar beat Antonelli by 0.117s for his maiden pole at the finale.",
+     "MAIDEN POLE", "Formula 1 · Reuters", "CONFIRMED"),
+    ("chelsea", "ENGLAND · FOOTBALL",
+     "Chelsea beat 10-man Liverpool 3-0",
+     "Caicedo headed the opener; Barcola saw red at 60' before two late goals.",
+     "CHE 3–0 LIV", "Sky · TheScore", "CONFIRMED"),
     ("sydney", "AUSTRALIA · WEATHER",
      "Total fire bans grip Sydney in 40°C heat",
      "Dry north-westerlies and El Niño heat keep Greater Sydney under extreme fire alerts.",
      "40°C HEAT", "BoM · RFS", "OFFICIAL"),
-    ("meloni", "ITALY · EUROPE",
-     "Meloni gives keynote at Rome Atreju rally",
-     "Italian PM keynotes at Circus Maximus, 18:00 CET; Le Pen and Abascal attend.",
-     "ROME · 18:00", "Atreju · Guardian", "TODAY"),
-    ("bolivia", "BOLIVIA · UNREST",
-     "Diesel-subsidy strike hits day six nationwide",
-     "Unions keep highways blocked in Santa Cruz and Potosí after talks broke down.",
-     "DAY 6 STRIKE", "Infobae · ANF", "CONFIRMED"),
-    ("venezuela", "VENEZUELA · POLITICS",
-     "González & Machado rally at Guanare",
-     "Back from exile in Spain, González joins Machado at Guanare's patron-saint rally.",
-     "EXILE RETURNS", "El País · MercoPress", "TODAY"),
+    ("spicejet", "INDIA · AVIATION",
+     "SpiceJet grounds its flights for six days",
+     "The airline suspends scheduled flights from today to 10 December; charters still run.",
+     "6-DAY HALT", "Indian Express · India Today", "TODAY"),
 ]
 
 # (number, lon, lat) — pins on the world map, numbered as the cards.
-# The Gulf cluster (4 Hormuz, 6 Riyadh, 8 Doha) and the India pair
-# (5 Delhi, 9 Mumbai) are too close for their badges to share: those
-# badges ride clear with leader lines in draw_map().
+# The Mediterranean/Gulf cluster (1 Kyiv, 5 Gaza, 6 Riyadh, 7 Doha,
+# 9 Hormuz, 10 Abu Dhabi, 3 Reko Diq) is too crowded for badges on
+# their points: those badges ride clear with leader lines in draw_map().
 PINS = [
-    (1, -16.6, 13.45), (2, 30.5, 50.4), (3, 61.97, 28.98),
-    (4, 56.25, 26.57), (5, 31.02, -29.85), (6, 46.7, 24.6),
-    (7, -122.4, 37.8), (8, 51.53, 25.29), (9, 72.88, 19.08),
-    (10, 151.21, -33.87), (11, 12.5, 41.9), (12, -63.2, -17.8),
-    (13, -69.74, 9.04),
+    (1, 30.5, 50.4), (2, -97.8, 31.1), (3, 61.97, 28.98),
+    (4, -16.6, 13.45), (5, 34.3, 31.4), (6, 46.7, 24.6),
+    (7, 51.53, 25.29), (8, -69.74, 9.04), (9, 56.25, 26.57),
+    (10, 54.4, 24.45), (11, -0.13, 51.5), (12, 151.21, -33.87),
+    (13, 77.2, 28.6),
 ]
 
 # (big figure, label) — the day in numbers panel.
 NUMBERS = [
-    ("1.15M", "Gambia voters today · IEC"),
-    ("28TH", "Zaporizhzhia NPP blackout; all-day cuts · IAEA"),
-    ("8", "hostages killed at Reko Diq mine · AP"),
-    ("6,750", "Doha Forum delegates · QNA"),
-    ("<$50K", "Bitcoin, two-year low · WSJ"),
-    ("40°C", "NSW heat & fire bans · BoM"),
+    ("12", "killed in Russian strikes on Ukraine · Reuters"),
+    ("8", "hostages dead in Reko Diq siege · AP"),
+    ("1961", "previous US military execution · AP"),
+    ("123", "Russian drones launched overnight · Kyiv"),
+    ("5", "tankers Iran says struck mines · IRGC"),
+    ("7", "candidates on The Gambia's ballot · IEC"),
 ]
 
 # Card number each NUMBERS figure belongs to (superscript in the band).
-NUMREF = [1, 2, 3, 8, 7, 10]
+NUMREF = [1, 3, 2, 1, 9, 4]
 
-# The day's scheduled follow-ups, both from STORIES.md.
-STILL_TITLE = "STILL TO COME — SATURDAY"
+# What is still ahead once Saturday's results are in.
+STILL_TITLE = "STILL TO COME — SUNDAY"
 STILL_ITEMS = [
-    "• Fort Hood execution, 1pm CST (19:00 UTC)",
-    "• Gambia polls close, 17:00 UTC",
-    "• Chelsea–Liverpool, 12:30 UTC",
+    "• Abu Dhabi Grand Prix, Sun 13:00 UTC",
     "• Chess Game 10 — Sunday, Geneva",
+    "• Ashes day three — Sunday, Brisbane",
+    "• Gambia counts votes for a result",
 ]
 
 # (headline, source) — stories 14..35 in the also-on-Saturday list.
 ALSO = [
-    ("Fort Hood firing squad goes ahead today", "AP · Reuters"),
-    ("Rain returns to Gaza: 20,000 more tents flooded", "PRFC · Al Jazeera"),
     ("Ashes: Australia 378/6 — a 44-run lead at the Gabba", "Reuters · AP"),
+    ("Gales and hail batter KwaZulu-Natal coast", "SAWS · SABC"),
+    ("Bitcoin slides below $50,000, a two-year low", "WSJ · TradingView"),
+    ("Meloni gives keynote at Rome Atreju rally", "Atreju · Guardian"),
+    ("Diesel-subsidy strike hits day six in Bolivia", "Infobae · ANF"),
+    ("Uganda: bus and taxi collide at Kassanda; 10 killed", "Police · Pearl Times"),
     ("Seven Ukrainian children return from Russia", "White House · RSOE"),
     ("Kyiv holds the line at Pokrovsk, Syrskii says", "Ukraine military"),
     ("UAE hosts Greece's PM in Abu Dhabi today", "Reuters diary"),
-    ("Abu Dhabi qualifying sets F1 finale grid", "Formula 1 · Sky Sports"),
     ("Putin and Modi sign deals on day two in Delhi", "Reuters"),
     ("Geneva title match rests; Sindarov leads Gukesh 5.5–3.5", "FIDE · Chess.com"),
     ("Falcon 9 launches NROL-132 spy satellites", "SpaceX · NRO"),
@@ -183,16 +183,14 @@ ALSO = [
     ("NBA Cup quarterfinals: Celtics–Pistons, Grizzlies–Blazers", "NBA"),
     ("Georgia–Texas meet in the final SEC title game", "NCAA"),
     ("WBBL final: Sixers v Scorchers at North Sydney Oval", "Cricket Australia"),
-    ("Thailand marks National Day, honouring King Bhumibol", "Official"),
-    ("UN marks World Soil Day and Volunteer Day", "UN · FAO"),
 ]
 
 ALSO_LEGEND = ("CHIPS: CONFIRMED = 2+ WIRES · OFFICIAL = AN ACT · "
                "REPORTED = 1 WIRE · CLAIM = A CLAIM · TODAY = SET FOR 5 DEC")
 
-FOOTER1 = ("NOT 5 DECEMBER, SO LEFT OUT — 4 DEC: Cuba leaflets · Holiday pardon · "
-           "Sarov blast · Payrolls −6,000 · Bolton jailed · Kyiv Fri strike · "
-           "Papua toll 62 · RBI 6.00% hike · 3 DEC: Nepal toll 3,915 · "
+FOOTER1 = ("NOT 5 DECEMBER, SO LEFT OUT — 4 DEC: US F-16 down over Hormuz · "
+           "Cuba leaflets · Sarov blast · Payrolls −6,000 · Bolton jailed · "
+           "Kyiv Fri strike · Papua toll 62 · RBI hike · 3 DEC: Nepal toll 3,915 · "
            "2 DEC: Horn appeal · Epstein bill · 1 DEC: Mauritania toll 100+")
 FOOTER2 = ("DATE CHECK — every story first reported Sat 5 Dec 2026 · "
            "Pictures are editorial illustrations made for this page, not news photographs.")
@@ -869,6 +867,53 @@ def paint_scene(page, slug, x, y, w, h):
             wy = y + h * (0.72 + i * 0.11)
             d.line([X(x + 8), X(wy), X(x + w - 8), X(wy)],
                    fill=(214, 230, 242), width=X(1.2))
+    elif slug == "f1":
+        page.rect(x, y, w, h, (24, 28, 44))            # night GP sky
+        for i in range(6):                             # floodlights
+            _ellipse(page, x + w * (0.08 + i * 0.16), y + h * 0.13,
+                     2.2, 2.2, (250, 205, 92))
+        page.rect(x, y + h * 0.60, w, h * 0.40, (38, 42, 52))   # asphalt
+        page.rect(x, y + h * 0.60, w, 2.5, (214, 60, 50))       # kerb
+        page.rect(x, y + h * 0.66, w, 2, (253, 251, 245))       # line
+        gy = y + h * 0.86                              # ground line
+        body = (62, 86, 148)
+        _poly(page, [(x + w * 0.20, gy - h * 0.10), (x + w * 0.34,
+                      gy - h * 0.13), (x + w * 0.46, gy - h * 0.30),
+                      (x + w * 0.58, gy - h * 0.30), (x + w * 0.70,
+                      gy - h * 0.13), (x + w * 0.82, gy - h * 0.10),
+                      (x + w * 0.82, gy - h * 0.04), (x + w * 0.20,
+                      gy - h * 0.04)], body)           # body wedge
+        page.rect(x + w * 0.185, gy - h * 0.26, w * 0.035, h * 0.20,
+                  body)                                # rear wing strut
+        page.rect(x + w * 0.155, gy - h * 0.30, w * 0.10, h * 0.045,
+                  (214, 60, 50))                       # rear wing
+        page.rect(x + w * 0.79, gy - h * 0.075, w * 0.10, h * 0.03,
+                  (214, 60, 50))                       # front wing
+        d.arc([X(x + w * 0.44), X(gy - h * 0.44), X(x + w * 0.60),
+               X(gy - h * 0.10)], 180, 360, fill=(253, 251, 245),
+              width=X(2.2))                            # halo
+        for wx in (0.28, 0.74):                        # wheels
+            _ellipse(page, x + w * wx, gy - h * 0.055, h * 0.115,
+                     h * 0.115, (8, 8, 12))
+            _ellipse(page, x + w * wx, gy - h * 0.055, h * 0.05,
+                     h * 0.05, (196, 200, 208))
+    elif slug == "chelsea":
+        page.rect(x, y, w, h, NAVY)                    # scoreboard
+        fb = page.f["sans_b"](25)
+        page.text(cx - page.twidth("3–0", fb) / 2, y + h * 0.13, "3–0",
+                  fb, (253, 251, 245))
+        lf = page.f["sans_b"](9)
+        page.text(x + w * 0.07, y + h * 0.30, "CHELSEA", lf,
+                  (250, 214, 160))
+        rt = "LIVERPOOL"
+        page.text(x + w * 0.93 - page.twidth(rt, lf), y + h * 0.30, rt,
+                  lf, (253, 251, 245))
+        page.rect(x + w * 0.865, y + h * 0.08, w * 0.065, h * 0.19,
+                  RED)                                 # the red card
+        page.rect(x, y + h * 0.80, w, h * 0.20, (46, 110, 62))  # pitch
+        page.rect(x, y + h * 0.80, w, 2, (253, 251, 245))
+        d.line([X(cx), X(y + h * 0.80), X(cx), X(y + h)],
+               fill=(253, 251, 245), width=X(1.2))
     elif slug == "oil":
         page.rect(x, y, w, h, SEA)
         _poly(page, [(x, y), (x + w * 0.42, y), (x + w * 0.30, y + h * 0.34),
@@ -916,21 +961,22 @@ def draw_big_data(page, slug, x, y, w):
             page.text(pen, y + 5, lab, fb, INK)
             pen += page.twidth(lab, fb) + 12
     elif slug == "ukraine-power":
-        page.text(x, y + 1, "40,500", page.f["sans_b"](14), RED)
-        pen = x + page.twidth("40,500", page.f["sans_b"](14)) + 4
-        page.text(pen, y + 5, "WITHOUT HEAT — KHERSON", fb, INK)
-        pen += page.twidth("WITHOUT HEAT — KHERSON", fb) + 12
-        page.text(pen, y + 1, "79,000", page.f["sans_b"](14), RED)
-        pen += page.twidth("79,000", page.f["sans_b"](14)) + 4
-        page.text(pen, y + 5, "ODESA", fb, INK)
+        stats = [("123", "DRONES"), ("25", "CRUISE MISSILES"),
+                 ("12", "KILLED")]
+        pen = x
+        for fig, lab in stats:
+            page.text(pen, y + 1, fig, page.f["sans_b"](14), RED)
+            pen += page.twidth(fig, page.f["sans_b"](14)) + 4
+            page.text(pen, y + 5, lab, fb, INK)
+            pen += page.twidth(lab, fb) + 12
     elif slug == "fort-hood":
-        page.text(x, y + 1, "1 PM CST", page.f["sans_b"](14), RED)
-        pen = x + page.twidth("1 PM CST", page.f["sans_b"](14)) + 4
-        page.text(pen, y + 5, "FIRING SQUAD TODAY", fb, INK)
-        pen += page.twidth("FIRING SQUAD TODAY", fb) + 12
-        page.text(pen, y + 1, "13", page.f["sans_b"](14), RED)
-        pen += page.twidth("13", page.f["sans_b"](14)) + 4
-        page.text(pen, y + 5, "KILLED IN 2009", fb, INK)
+        stats = [("13", "KILLED IN 2009"), ("1961", "PREVIOUS EXECUTION")]
+        pen = x
+        for fig, lab in stats:
+            page.text(pen, y + 1, fig, page.f["sans_b"](14), RED)
+            pen += page.twidth(fig, page.f["sans_b"](14)) + 4
+            page.text(pen, y + 5, lab, fb, INK)
+            pen += page.twidth(lab, fb) + 12
     elif slug == "reko-diq":
         stats = [("8", "HOSTAGES DEAD"), ("7", "GUNMEN KILLED"),
                  ("1,000+", "SAVED")]
@@ -966,7 +1012,16 @@ def draw_data(page, slug, x, y, w):
     """One mini data or diagram element per small card, in its strip."""
     d = page.d
     fb8 = page.f["sans_b"](8)
-    if slug == "fort-hood":
+    if slug == "gambia":
+        page.text(x, y + 1, "1.15M VOTERS", page.f["sans_b"](9), RED)
+        page.text(x + 72, y + 1, "· 7 CANDIDATES", fb8, INK)
+    elif slug == "f1":
+        page.text(x, y, "1:23.956", page.f["sans_b"](10), RED)
+        page.text(x + 52, y + 2, "POLE LAP · Q3", fb8, INK)
+    elif slug == "chelsea":
+        page.text(x, y, "3–0", page.f["sans_b"](12), RED)
+        page.text(x + 30, y + 3, "GOALS 17' · 82' · 87'", fb8, INK)
+    elif slug == "fort-hood":
         page.text(x, y, "1 PM CST", page.f["sans_b"](12), RED)
         page.text(x + 58, y + 3, "FIRST SINCE 1961", fb8, INK)
     elif slug == "f16":
@@ -996,8 +1051,8 @@ def draw_data(page, slug, x, y, w):
         page.text(x, y + 1, "CIRCUS MAXIMUS", fb8, RED)
         page.text(x + 82, y + 1, "· 18:00 CET", fb8, INK)
     elif slug == "venezuela":
-        page.text(x, y + 1, "GUANARE", fb8, RED)
-        page.text(x + 48, y + 1, "· FIRST RALLY BACK", fb8, INK)
+        page.text(x, y + 1, "STONES + BOTTLES", fb8, RED)
+        page.text(x + 86, y + 1, "· NO ONE HURT", fb8, INK)
     elif slug == "ashes":
         page.text(x, y, "ROOT 138*", page.f["sans_b"](9), RED)
         page.text(x + 62, y + 2, "STARC 6/75", fb8, INK)
@@ -1032,14 +1087,12 @@ def draw_data(page, slug, x, y, w):
         page.text(x + 52, y + 1, "· BLOCKED", fb8, INK)
         page.text(x + 108, y + 1, "· TALKS DOWN", fb8, INK)
     elif slug == "gaza":
-        page.text(x, y, "20,000", page.f["sans_b"](12), RED)
-        page.text(x + 45, y + 3, "MORE TENTS", fb8, INK)
-        page.text(x + 106, y + 3, "· 1.4M IN TENTS", page.f["sans"](8), GREY)
+        page.text(x, y, "12", page.f["sans_b"](12), RED)
+        page.text(x + 17, y + 3, "CAMPS FLOODED", fb8, INK)
+        page.text(x + 97, y + 3, "· 1.4M IN TENTS", page.f["sans"](8), GREY)
     elif slug == "oil":
-        pts = [(x, y + 2), (x + 18, y + 8), (x + 30, y + 2)]
-        d.line([(X(a), X(b)) for a, b in pts], fill=RED, width=X(1.8))
-        page.text(x + 36, y + 1, "$90.51 · −2.6%", page.f["sans_b"](9), RED)
-        page.text(x + 108, y + 2, "HORMUZ 53%", fb8, INK)
+        page.text(x, y + 1, "5 TANKERS", page.f["sans_b"](9), RED)
+        page.text(x + 56, y + 1, "· NO CONFIRMATION", fb8, INK)
 
 
 # ---------------------------------------------------------------- the map
@@ -1096,13 +1149,12 @@ def draw_map(page, x, y, w, h):
             x1 = px(-167.5 + 5 * c1 + 2.6)
             d.rectangle([X(x0), X(y0), X(x1), X(y1)],
                         fill=(203, 190, 156))
-    # The Gulf cluster (3, 4, 6, 8) and the India pair (5, 9) are too
+    # The Mediterranean/Gulf cluster (1, 5, 6, 7, 9, 10, 3) is too
     # crowded for badges on their points: those badges ride clear with
-    # short leader lines; every other badge sits on its true point.
-    # Pin 3 (Reko Diq, 61.97/28.98) sits ~6 deg from pin 4's old badge
-    # spot, so 4 shifts west and 9 east to keep every badge clear.
-    badge_at = {3: (71.2, 29.8), 4: (60.5, 28.0), 6: (40.0, 22.0),
-                8: (51.5, 32.5), 9: (80.0, 14.0)}
+    # short leader lines (solved pairwise >= 14.5 px apart, see the
+    # final-round audit); every other badge sits on its true point.
+    badge_at = {3: (68.9, 16.2), 5: (35.1, 10.0), 6: (44.9, 50.3),
+                7: (50.4, -2.4), 9: (60.2, 53.4)}
     for num, lon, lat in PINS:
         cx, cy = px(lon), py(lat)
         bx, by_ = badge_at.get(num, (lon, lat))
@@ -1140,7 +1192,7 @@ def render_page():
     page.rect(0, 0, PAGE, 98, NAVY)
     page.tracked(M, 9, PAPER_NAME, F["sans_b"](11), (246, 241, 229),
                  tracking=2.2)
-    page.text(M, 24, DAY_LINE, F["serif_b"](40), (253, 251, 245))
+    page.text(M, 24, DAY_LINE, F["serif_b"](44), (253, 251, 245))
     page.text(M, 76, TICKER, F["serif_i"](12.5), (250, 214, 160))
     page.tracked(0, 10, MASTHEAD_R1, F["sans_b"](10.5), (246, 241, 229),
                  tracking=1.4, right_at=PAGE - M)
@@ -1151,7 +1203,7 @@ def render_page():
     page.tracked(M, 106, "SATURDAY IN NUMBERS", F["sans_b"](9.5), RED,
                  tracking=1.6)
     cellw = CW / 6
-    figf, labf, supf = F["sans_b"](21), F["sans"](7.5), F["sans_b"](10)
+    figf, labf, supf = F["sans_b"](23), F["sans"](7.5), F["sans_b"](10)
     for i, ((fig, lab), ref) in enumerate(zip(NUMBERS, NUMREF)):
         cx = M + i * cellw
         page.text(cx + 2, 115, fig, figf, RED)
@@ -1164,7 +1216,7 @@ def render_page():
             ly += 9
 
     # ---- timeline strip (one chronological line, all UTC) ---------------
-    ty = 162
+    ty = 165
     page.rect(M - 4, ty, CW + 8, 30, CARD)
     page.d.rectangle([X(M - 4), X(ty), X(M - 4 + CW + 8), X(ty + 30)],
                      outline=LINE, width=X(1))
@@ -1179,7 +1231,7 @@ def render_page():
         page.text(ex, ty + 10, event, F["sans"](8.5), INK)
 
     # ---- three big cards --------------------------------------------------
-    by = 196
+    by = 199
     bh = 270
     gap = 12
     bw = (CW - 2 * gap) / 3
@@ -1188,30 +1240,30 @@ def render_page():
         page.rect(x, by, bw, bh, CARD)
         page.d.rectangle([X(x), X(by), X(x + bw), X(by + bh)],
                          outline=LINE, width=X(1))
-        paint_scene(page, slug, x + 1, by + 1, bw - 2, 118)
+        paint_scene(page, slug, x + 1, by + 1, bw - 2, 112)
         badge(page, x + 14, by + 14, i + 1)
-        page.rect(x + 1, by + 119, bw - 2, 17, RED)
-        page.text(x + 8, by + 122, chip, F["sans_b"](10), (255, 255, 255))
-        page.text(x + 8, by + 140, tag, F["sans_b"](9), RED)
-        hf = F["serif_b"](21)
-        ly = by + 151
+        page.rect(x + 1, by + 113, bw - 2, 17, RED)
+        page.text(x + 8, by + 116, chip, F["sans_b"](10), (255, 255, 255))
+        page.text(x + 8, by + 134, tag, F["sans_b"](9), RED)
+        hf = F["serif_b"](23)
+        ly = by + 143
         for ln in page.wrap(head, hf, bw - 16)[:2]:
             page.text(x + 8, ly, ln, hf, INK)
-            ly += 23
+            ly += 25
         sf = F["sans"](10)
-        ly = by + 199
+        ly = by + 196
         for ln in page.wrap(summ, sf, bw - 16)[:2]:
             page.text(x + 8, ly, ln, sf, INK)
             ly += 12
-        page.rect(x + 4, by + 223, bw - 8, 14, (248, 226, 224))
+        page.rect(x + 4, by + 222, bw - 8, 14, (248, 226, 224))
         wlab = "WHY IT MATTERS"
         wlf = F["sans_b"](8)
-        page.text(x + 8, by + 228, wlab, wlf, RED)
+        page.text(x + 8, by + 227, wlab, wlf, RED)
         wx = x + 8 + page.twidth(wlab, wlf) + 5
-        page.text(wx, by + 226.5, why, F["serif_i"](10.5), INK)
-        draw_big_data(page, slug, x + 8, by + 236, bw - 16)
-        page.text(x + 8, by + 258, "— " + src_, F["sans"](8.5), GREY)
-        status_chip(page, x + bw - 8, by + 256, status, h=12)
+        page.text(wx, by + 225.5, why, F["serif_i"](10.5), INK)
+        draw_big_data(page, slug, x + 8, by + 235, bw - 16)
+        page.text(x + 8, by + 257, "— " + src_, F["sans"](8.5), GREY)
+        status_chip(page, x + bw - 8, by + 255, status, h=12)
 
     # ---- ten small cards ----------------------------------------------------
     sy = 474
@@ -1270,7 +1322,7 @@ def render_page():
     colw = (CW - (cols - 1) * cgap) / cols
     per_col = (len(ALSO) + cols - 1) // cols
     iy = ay + 19
-    panel_bottom = iy + per_col * 11.8 + 2
+    panel_bottom = iy + per_col * 12.0 + 2
     page.rect(M - 4, ay - 7, CW + 8, panel_bottom - (ay - 7), CARD)
     page.d.rectangle([X(M - 4), X(ay - 7), X(M - 4 + CW + 8),
                       X(panel_bottom)], outline=LINE, width=X(1))
@@ -1279,11 +1331,11 @@ def render_page():
     page.tracked(0, ay + 2, ALSO_LEGEND, F["sans"](7.5), GREY,
                  tracking=0.3, right_at=PAGE - M)
     page.line(M, ay + 15, CW, LINE, 1)
-    nf2, bf, sf2 = F["sans_b"](9.5), F["sans_b"](9.5), F["sans"](8.5)
+    nf2, bf, sf2 = F["sans_b"](10), F["sans_b"](10), F["sans"](8.5)
     for pos, (head, src_) in enumerate(ALSO):
         c, r = divmod(pos, per_col)
         x = M + c * (colw + cgap)
-        yy = iy + r * 11.8
+        yy = iy + r * 12.0
         num = f"{pos + 14}"
         page.text(x, yy, num, nf2, RED)
         hx = x + page.twidth(num, nf2) + 5
@@ -1295,7 +1347,7 @@ def render_page():
         sx = hx + page.twidth(head, bf)
         if sx + page.twidth(src_txt, sf2) <= x + colw:
             page.text(sx, yy + 0.7, src_txt, sf2, GREY)
-    also_bottom = iy + per_col * 11.8
+    also_bottom = iy + per_col * 12.0
 
     # ---- footer ------------------------------------------------------------------
     page.d.rectangle([X(M - 4), X(also_bottom + 1), X(M - 4 + CW + 8),
