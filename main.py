@@ -45,7 +45,7 @@ PAPER_NAME = "THE WORLD IN ONE DAY"
 DAY_LINE = "Saturday 5 December 2026"
 TICKER = ("Gambia votes on Barrow's third term · Ukraine all-day power cuts · "
           "F-16 down off Iran · Fort Hood execution today · Bitcoin below $50,000")
-MASTHEAD_R1 = "35 STORIES · 13 IN PICTURES"
+MASTHEAD_R1 = "36 STORIES · 13 IN PICTURES"
 MASTHEAD_R2 = "EVERY STORY SOURCED · ALL DATED"
 
 # (day-part, event) — the timeline strip under the numbers band.
@@ -74,12 +74,12 @@ BIG = [
      "its 28th — Rosatom floats a 5 Dec truce to fix its 330 kV line.",
      "The grid decides how Ukrainians live.",
      "Ukrenergo · Reuters", "CONFIRMED"),
-    ("fort-hood", "FIRST IN 65 YEARS", "UNITED STATES · JUSTICE",
-     "Fort Hood set for first military execution since 1961",
-     "The Supreme Court cleared the way Friday; ex-Maj. Nidal Hasan "
-     "faces a firing squad at 1 p.m. CST for the 2009 shooting.",
-     "First military firing squad since WWII.", "AP · Reuters",
-     "OFFICIAL"),
+    ("reko-diq", "8 HOSTAGES DEAD", "PAKISTAN · SECURITY",
+     "Reko Diq mine siege ends with 8 hostages dead",
+     "Troops end the Baloch militants' raid on the Barrick-run "
+     "copper-gold camp in Chagai; all seven gunmen were killed.",
+     "A giant untapped copper-gold deposit.", "AP · Reuters",
+     "CONFIRMED"),
 ]
 
 # (slug, tag, headline, summary, banner, source, status) — the small cards.
@@ -131,7 +131,7 @@ SMALL = [
 # (5 Delhi, 9 Mumbai) are too close for their badges to share: those
 # badges ride clear with leader lines in draw_map().
 PINS = [
-    (1, -16.6, 13.45), (2, 30.5, 50.4), (3, -97.78, 31.13),
+    (1, -16.6, 13.45), (2, 30.5, 50.4), (3, 61.97, 28.98),
     (4, 56.25, 26.57), (5, 31.02, -29.85), (6, 46.7, 24.6),
     (7, -122.4, 37.8), (8, 51.53, 25.29), (9, 72.88, 19.08),
     (10, 151.21, -33.87), (11, 12.5, 41.9), (12, -63.2, -17.8),
@@ -142,7 +142,7 @@ PINS = [
 NUMBERS = [
     ("1.15M", "Gambia voters today · IEC"),
     ("28TH", "Zaporizhzhia NPP blackout; all-day cuts · IAEA"),
-    ("65 YRS", "since last US military execution"),
+    ("8", "hostages killed at Reko Diq mine · AP"),
     ("6,750", "Doha Forum delegates · QNA"),
     ("<$50K", "Bitcoin, two-year low · WSJ"),
     ("40°C", "NSW heat & fire bans · BoM"),
@@ -162,6 +162,7 @@ STILL_ITEMS = [
 
 # (headline, source) — stories 14..35 in the also-on-Saturday list.
 ALSO = [
+    ("Fort Hood firing squad goes ahead today", "AP · Reuters"),
     ("Rain returns to Gaza: 20,000 more tents flooded", "PRFC · Al Jazeera"),
     ("Ashes: Australia 378/6 — a 44-run lead at the Gabba", "Reuters · AP"),
     ("Seven Ukrainian children return from Russia", "White House · RSOE"),
@@ -402,6 +403,35 @@ def paint_scene(page, slug, x, y, w, h):
                      (x + w * 0.50, y + h * 0.94), (x + w * 0.63,
                      y + h * 0.44), (x + w * 0.565, y + h * 0.44)],
               (246, 190, 80))                         # lightning bolt
+    elif slug == "reko-diq":
+        page.rect(x, y, w, h, (240, 216, 168))         # dawn sky
+        _ellipse(page, x + w * 0.85, y + h * 0.26, h * 0.17, h * 0.17,
+                 (246, 190, 80))                      # sun
+        _poly(page, [(x, y + h * 0.64), (x + w * 0.24, y + h * 0.34),
+                     (x + w * 0.48, y + h * 0.64)], (168, 124, 78))
+        _poly(page, [(x + w * 0.40, y + h * 0.66), (x + w * 0.68,
+                     y + h * 0.38), (x + w, y + h * 0.66)],
+              (150, 108, 64))                         # ridges
+        page.rect(x, y + h * 0.66, w, h * 0.34, (203, 164, 102))
+        tx = x + w * 0.30                             # mine headframe
+        d.line([X(tx - w * 0.075), X(y + h * 0.94), X(tx),
+                X(y + h * 0.14)], fill=(60, 48, 36), width=X(3))
+        d.line([X(tx + w * 0.075), X(y + h * 0.94), X(tx),
+                X(y + h * 0.14)], fill=(60, 48, 36), width=X(3))
+        for t in (0.36, 0.56, 0.76):
+            half = w * 0.075 * (t - 0.14) / 0.80
+            page.rect(tx - half, y + h * t, half * 2, 2.4, (60, 48, 36))
+        page.rect(tx - w * 0.02, y + h * 0.10, w * 0.04, h * 0.05,
+                  (60, 48, 36))                       # crown wheel block
+        for bx, bw_, bh_ in ((0.58, 0.13, 0.15), (0.74, 0.17, 0.19),
+                             (0.52, 0.08, 0.10)):     # camp buildings
+            page.rect(x + w * bx, y + h * (0.94 - bh_), w * bw_,
+                      h * bh_, (74, 58, 40))
+            for r in range(2):
+                for c in range(3):
+                    page.rect(x + w * bx + 4 + c * w * bw_ * 0.30,
+                              y + h * (0.94 - bh_) + 4 + r * h * 0.055,
+                              3.4, 2.6, (250, 205, 92))
     elif slug == "f16":
         page.rect(x, y, w, h, (26, 32, 52))           # night sky
         _ellipse(page, x + w * 0.84, y + h * 0.24, h * 0.16, h * 0.16,
@@ -901,6 +931,15 @@ def draw_big_data(page, slug, x, y, w):
         page.text(pen, y + 1, "13", page.f["sans_b"](14), RED)
         pen += page.twidth("13", page.f["sans_b"](14)) + 4
         page.text(pen, y + 5, "KILLED IN 2009", fb, INK)
+    elif slug == "reko-diq":
+        stats = [("8", "HOSTAGES DEAD"), ("7", "GUNMEN KILLED"),
+                 ("1,000+", "SAVED")]
+        pen = x
+        for fig, lab in stats:
+            page.text(pen, y + 1, fig, page.f["sans_b"](14), RED)
+            pen += page.twidth(fig, page.f["sans_b"](14)) + 4
+            page.text(pen, y + 5, lab, fb, INK)
+            pen += page.twidth(lab, fb) + 12
     elif slug == "kyiv":
         days = [("TUE", 5), ("WED", 8), ("FRI", 5), ("EVE", 2)]
         bw = w / 4 - 10
@@ -1057,11 +1096,13 @@ def draw_map(page, x, y, w, h):
             x1 = px(-167.5 + 5 * c1 + 2.6)
             d.rectangle([X(x0), X(y0), X(x1), X(y1)],
                         fill=(203, 190, 156))
-    # The Gulf cluster (4, 6, 8) and the India pair (5, 9) are too
+    # The Gulf cluster (3, 4, 6, 8) and the India pair (5, 9) are too
     # crowded for badges on their points: those badges ride clear with
     # short leader lines; every other badge sits on its true point.
-    badge_at = {4: (62.0, 29.5), 6: (40.0, 22.0), 8: (51.5, 32.5),
-                9: (72.9, 12.5)}
+    # Pin 3 (Reko Diq, 61.97/28.98) sits ~6 deg from pin 4's old badge
+    # spot, so 4 shifts west and 9 east to keep every badge clear.
+    badge_at = {3: (71.2, 29.8), 4: (60.5, 28.0), 6: (40.0, 22.0),
+                8: (51.5, 32.5), 9: (80.0, 14.0)}
     for num, lon, lat in PINS:
         cx, cy = px(lon), py(lat)
         bx, by_ = badge_at.get(num, (lon, lat))
@@ -1233,7 +1274,7 @@ def render_page():
     page.rect(M - 4, ay - 7, CW + 8, panel_bottom - (ay - 7), CARD)
     page.d.rectangle([X(M - 4), X(ay - 7), X(M - 4 + CW + 8),
                       X(panel_bottom)], outline=LINE, width=X(1))
-    page.tracked(M, ay, "ALSO ON SATURDAY — 22 MORE STORIES", F["sans_b"](11),
+    page.tracked(M, ay, "ALSO ON SATURDAY — 23 MORE STORIES", F["sans_b"](11),
                  INK, tracking=1.6)
     page.tracked(0, ay + 2, ALSO_LEGEND, F["sans"](7.5), GREY,
                  tracking=0.3, right_at=PAGE - M)

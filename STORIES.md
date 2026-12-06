@@ -1,5 +1,17 @@
 # STORIES — The World Today, Saturday 5 December 2026
 
+> **Addendum — Reko Diq fix round (6 Dec 2026).** The shipped page in
+> `main.py` (the source of truth; this file predates the breadth rebuild)
+> now carries **36 stories, 13 pictured**. Big card 3 is **Reko Diq**:
+> militants raided Barrick's copper-gold camp at Reko Diq, Chagai
+> district, Balochistan, on the night of 4–5 Dec; the army rescue ended
+> Saturday 5 Dec with 8 hostages killed (1 Australian, 2 South Africans,
+> 5 Pakistanis), all 7 gunmen killed, 1 Pakistani soldier killed, about
+> two dozen people taken hostage and more than 1,000 employees evacuated
+> (AP, 5 Dec 2026). Fort Hood moved from big card 3 to brief 14. Pin 3
+> sits at Reko Diq (61.97°E, 28.98°N); the numbers band's third figure
+> is the Reko Diq toll (ref 3). Full audit: `../analysis/FIX-REKODIQ-1206.md`.
+
 Every story on the page was first reported on **Saturday 5 December 2026**
 (in some time zone). Friday-evening UTC items that first reached the wires
 in Asia on Saturday morning count as the day's overnight news — each entry
